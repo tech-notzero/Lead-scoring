@@ -1,0 +1,1201 @@
+lead_id,created_date,lead_source,industry,company_size,job_seniority,region,monthly_website_visits,emails_opened,pages_viewed,time_on_site_minutes,downloaded_whitepaper,attended_webinar,had_discovery_call,requested_demo,email_verified,marketing_cost_usd,mql_qualified,sql_qualified
+OP-00001,2026-11-17,Webinar,Other,11-50,Entry,North America,2,4,6,1.3,0,0,0,0,1,70.13,1,0
+OP-00002,2026-10-11,Website,Other,501-1000,Director,North America,12,14,22,2.5,1,1,0,0,1,45.53,0,0
+OP-00003,2026-10-03,Website,Technology,1000+,Mid,Europe,8,4,8,0.7,0,1,0,0,1,44.96,1,1
+OP-00004,2026-11-15,Referral,Consulting,1-10,Entry,North America,16,11,22,0.5,0,0,0,1,0,55.87,0,0
+OP-00005,2026-10-12,Email Campaign,Healthcare,11-50,C-Level,Asia Pacific,7,7,13,1.3,0,0,0,0,0,55.03,0,0
+OP-00006,2026-10-10,Google Ads,Retail,1-10,Entry,Asia Pacific,15,8,38,3.7,0,0,1,1,1,134.4,1,1
+OP-00007,2026-11-21,Trade Show,Other,1000+,Mid,Europe,14,11,22,7.8,1,1,0,0,1,428.53,1,1
+OP-00008,2026-11-16,Google Ads,Manufacturing,501-1000,Mid,North America,8,4,25,4.2,1,1,1,0,1,219.6,0,0
+OP-00009,2026-11-12,LinkedIn Ads,Education,201-500,Mid,North America,20,14,60,4.6,0,1,1,1,1,192.35,1,0
+OP-00010,2026-09-11,LinkedIn Ads,Consulting,1000+,Entry,North America,2,6,8,0.2,0,0,0,0,1,167.62,0,0
+OP-00011,2026-10-06,Cold Call,Retail,51-200,Mid,North America,10,5,21,3.6,0,0,0,1,1,252.56,0,0
+OP-00012,2026-11-06,Cold Call,Retail,501-1000,Senior,Asia Pacific,9,4,16,1.9,0,1,0,1,1,214.09,1,1
+OP-00013,2026-11-23,Google Ads,Other,51-200,Director,Asia Pacific,13,15,20,10.2,0,0,0,1,1,147.31,1,0
+OP-00014,2026-11-28,Google Ads,Technology,51-200,C-Level,Europe,8,4,16,1.6,0,0,0,0,1,222.87,0,0
+OP-00015,2026-09-30,LinkedIn Ads,Manufacturing,51-200,Entry,North America,12,9,30,5.3,1,0,1,1,1,172.89,1,1
+OP-00016,2026-09-16,Website,Retail,51-200,Mid,North America,9,4,22,3.4,0,0,0,0,0,28.91,1,1
+OP-00017,2026-11-06,Google Ads,Technology,11-50,Mid,Middle East & Africa,7,3,4,0.8,0,0,0,0,1,125.2,0,0
+OP-00018,2026-11-23,Cold Call,Technology,1-10,Senior,North America,9,6,18,2.8,0,1,0,0,1,272.87,0,0
+OP-00019,2026-10-27,Referral,Education,11-50,Senior,Europe,5,5,10,2.6,0,0,0,0,1,36.02,0,0
+OP-00020,2026-10-13,Email Campaign,Education,501-1000,Mid,Europe,8,1,12,1.4,1,0,1,0,1,52.14,1,1
+OP-00021,2026-10-16,Email Campaign,Finance,201-500,Senior,Latin America,6,6,10,0.4,0,0,0,0,1,79.46,1,0
+OP-00022,2026-10-15,Cold Call,Consulting,51-200,Mid,North America,7,5,7,0.4,0,0,1,0,0,173.61,0,0
+OP-00023,2026-10-23,Email Campaign,Education,51-200,Entry,Middle East & Africa,11,3,13,4.3,0,0,0,0,1,47.01,1,0
+OP-00024,2026-10-24,Cold Call,Manufacturing,51-200,Senior,Asia Pacific,6,3,9,1.9,0,0,0,0,1,246.38,1,0
+OP-00025,2026-10-19,Cold Call,Manufacturing,11-50,Mid,Asia Pacific,3,6,20,5.7,0,0,0,0,1,387.36,1,0
+OP-00026,2026-10-24,Website,Technology,11-50,Mid,North America,4,4,6,6.5,0,0,0,0,1,39.8,0,0
+OP-00027,2026-09-18,Website,Finance,201-500,Mid,Latin America,8,6,23,3.5,0,0,0,0,1,47.74,0,0
+OP-00028,2026-09-29,Referral,Other,11-50,Senior,North America,1,6,9,0.5,0,1,0,0,1,59.49,0,0
+OP-00029,2026-09-23,Website,Finance,1000+,Director,Asia Pacific,7,5,11,7.7,0,0,0,0,1,30.91,1,0
+OP-00030,2026-09-29,Google Ads,Technology,201-500,Entry,Europe,5,6,13,3.8,0,0,0,0,1,112.39,0,0
+OP-00031,2026-09-20,Google Ads,Technology,501-1000,Entry,Europe,13,8,31,5.5,1,1,0,0,1,120.85,0,0
+OP-00032,2026-10-22,Email Campaign,Technology,1000+,Mid,Europe,18,11,36,10.3,0,0,0,0,0,59.59,1,1
+OP-00033,2026-09-11,Website,Consulting,1-10,Director,North America,7,1,13,1.4,0,0,0,0,1,78.52,0,0
+OP-00034,2026-10-23,LinkedIn Ads,Technology,1-10,Entry,North America,7,15,24,3.0,0,1,0,1,0,110.95,0,0
+OP-00035,2026-11-02,Email Campaign,Manufacturing,201-500,Mid,North America,6,5,17,1.3,1,0,0,0,1,32.81,1,0
+OP-00036,2026-09-23,Website,Manufacturing,501-1000,Director,North America,3,4,5,2.1,0,0,1,1,1,31.74,1,0
+OP-00037,2026-10-06,Google Ads,Retail,501-1000,Entry,Europe,7,4,18,1.6,0,0,0,0,1,86.98,1,0
+OP-00038,2026-10-10,Email Campaign,Consulting,201-500,Director,North America,8,4,12,0.6,1,0,0,0,0,41.51,1,0
+OP-00039,2026-11-16,Google Ads,Finance,11-50,Senior,North America,8,9,20,5.6,0,0,0,1,1,141.16,0,0
+OP-00040,2026-11-03,LinkedIn Ads,Finance,201-500,Senior,North America,2,2,13,2.5,1,0,0,0,0,219.61,1,0
+OP-00041,2026-10-21,LinkedIn Ads,Retail,501-1000,Mid,Europe,19,9,33,4.7,1,1,1,0,1,251.16,1,0
+OP-00042,2026-10-23,Website,Retail,1-10,Senior,North America,6,4,16,0.3,0,0,0,1,1,29.74,1,0
+OP-00043,2026-10-27,Email Campaign,Finance,201-500,Senior,Asia Pacific,11,8,11,6.7,0,0,0,0,1,44.17,1,0
+OP-00044,2026-10-29,Website,Technology,51-200,Senior,Asia Pacific,17,7,21,5.6,1,1,1,1,1,27.83,1,1
+OP-00045,2026-09-01,Email Campaign,Other,11-50,Mid,North America,7,9,18,2.1,0,0,0,0,1,33.57,0,0
+OP-00046,2026-10-27,Website,Technology,501-1000,Mid,North America,7,5,19,3.2,0,0,0,1,0,32.06,1,1
+OP-00047,2026-11-24,Email Campaign,Technology,11-50,Entry,Europe,2,4,7,2.8,0,0,0,0,1,41.4,0,0
+OP-00048,2026-10-07,Referral,Retail,1-10,Entry,North America,16,9,18,6.7,0,0,1,0,1,65.35,1,1
+OP-00049,2026-10-20,Google Ads,Healthcare,11-50,Director,Asia Pacific,5,2,8,1.6,0,0,0,1,1,176.29,1,0
+OP-00050,2026-11-12,Website,Retail,51-200,Entry,Asia Pacific,13,9,38,4.0,1,1,0,1,1,32.18,1,1
+OP-00051,2026-10-30,Google Ads,Other,51-200,Mid,North America,5,5,13,1.5,0,1,0,0,1,125.85,0,0
+OP-00052,2026-10-11,LinkedIn Ads,Technology,11-50,Mid,Europe,8,5,22,2.6,0,1,1,0,1,219.75,1,1
+OP-00053,2026-11-19,Email Campaign,Manufacturing,51-200,Entry,Latin America,28,16,34,5.5,1,0,1,0,1,37.1,1,1
+OP-00054,2026-11-24,Website,Consulting,51-200,Entry,Asia Pacific,22,10,34,7.1,0,0,1,0,1,42.34,1,1
+OP-00055,2026-10-05,Website,Retail,11-50,Director,North America,7,8,10,2.6,0,0,0,0,1,24.01,1,0
+OP-00056,2026-09-27,Referral,Finance,501-1000,Director,Europe,12,5,10,1.9,0,0,0,0,1,40.81,1,1
+OP-00057,2026-09-20,LinkedIn Ads,Technology,51-200,Director,North America,10,12,36,8.3,1,0,1,0,1,271.91,0,0
+OP-00058,2026-10-27,Email Campaign,Technology,501-1000,Senior,North America,14,7,18,9.5,0,0,0,0,1,45.22,1,0
+OP-00059,2026-09-24,Referral,Consulting,501-1000,Mid,North America,13,12,26,9.7,0,0,1,1,1,77.43,1,1
+OP-00060,2026-11-02,Referral,Retail,1000+,Senior,North America,4,1,7,0.3,0,0,0,0,0,63.28,0,0
+OP-00061,2026-09-09,Cold Call,Education,1000+,Director,North America,17,15,39,1.2,1,0,1,0,1,230.39,1,0
+OP-00062,2026-11-19,Google Ads,Technology,1000+,Director,Europe,22,20,52,9.4,1,1,1,1,1,179.7,1,1
+OP-00063,2026-11-03,Website,Manufacturing,51-200,Entry,Europe,8,3,14,4.5,0,0,0,0,1,24.36,0,0
+OP-00064,2026-09-21,Website,Consulting,201-500,Mid,North America,17,8,35,5.0,0,0,0,0,1,48.24,0,0
+OP-00065,2026-09-24,LinkedIn Ads,Retail,51-200,Entry,Latin America,11,10,18,1.7,0,0,0,0,1,129.75,0,0
+OP-00066,2026-11-18,Email Campaign,Retail,1-10,Mid,Europe,17,7,29,3.6,0,0,0,0,0,37.42,0,0
+OP-00067,2026-09-29,Email Campaign,Technology,51-200,Entry,Europe,11,8,24,1.1,0,1,0,0,1,60.15,1,1
+OP-00068,2026-11-05,Cold Call,Technology,501-1000,Mid,North America,5,1,9,2.6,0,0,0,0,1,248.55,0,0
+OP-00069,2026-09-02,Referral,Education,51-200,Senior,North America,3,1,10,0.9,0,0,0,0,1,83.99,1,0
+OP-00070,2026-09-21,Email Campaign,Education,11-50,Entry,Asia Pacific,26,12,45,9.1,1,1,1,1,1,50.78,1,1
+OP-00071,2026-09-21,Website,Manufacturing,1000+,Senior,Latin America,9,6,10,2.7,1,0,0,0,1,34.6,0,0
+OP-00072,2026-11-13,Email Campaign,Finance,1-10,Senior,Europe,8,9,18,8.7,0,0,0,0,1,46.06,0,0
+OP-00073,2026-11-16,Cold Call,Other,1000+,Mid,Asia Pacific,5,5,9,1.0,0,0,1,1,1,335.9,1,0
+OP-00074,2026-09-04,Cold Call,Retail,11-50,Mid,North America,5,5,23,0.7,0,0,0,0,1,220.26,1,0
+OP-00075,2026-09-08,Webinar,Finance,51-200,Mid,North America,8,1,13,4.5,0,1,0,1,1,81.79,1,0
+OP-00076,2026-09-18,Webinar,Education,1-10,Entry,North America,8,5,17,0.5,0,1,0,1,1,64.19,0,0
+OP-00077,2026-11-01,Referral,Finance,1-10,Senior,North America,20,17,51,5.0,0,1,1,1,1,61.54,1,1
+OP-00078,2026-11-28,Webinar,Technology,1000+,Senior,Europe,8,0,9,3.2,0,0,0,0,1,62.55,0,0
+OP-00079,2026-11-28,Webinar,Retail,1-10,Senior,Middle East & Africa,10,9,17,6.4,0,0,0,0,1,114.45,1,1
+OP-00080,2026-09-17,LinkedIn Ads,Retail,11-50,Mid,North America,15,10,34,4.5,1,0,0,1,1,117.52,0,0
+OP-00081,2026-11-11,LinkedIn Ads,Consulting,201-500,Mid,North America,37,19,84,2.4,1,1,1,1,1,172.99,1,1
+OP-00082,2026-10-07,Email Campaign,Education,11-50,Entry,North America,15,7,20,1.3,1,0,0,0,1,56.44,0,0
+OP-00083,2026-09-01,Cold Call,Retail,51-200,C-Level,Asia Pacific,39,28,63,15.5,1,1,1,1,1,207.65,1,1
+OP-00084,2026-10-29,Webinar,Technology,51-200,Entry,Latin America,12,5,15,11.2,1,0,0,1,1,98.21,1,1
+OP-00085,2026-10-08,Referral,Other,201-500,Senior,North America,11,10,19,2.6,0,0,1,0,1,60.08,1,1
+OP-00086,2026-10-04,Email Campaign,Healthcare,51-200,C-Level,Asia Pacific,12,13,32,9.6,1,1,1,1,1,50.12,1,1
+OP-00087,2026-09-06,Email Campaign,Other,201-500,Mid,North America,2,4,2,1.4,0,0,0,0,1,85.46,0,0
+OP-00088,2026-11-16,Webinar,Healthcare,1000+,Mid,Europe,4,2,10,0.6,1,0,0,0,0,101.77,1,0
+OP-00089,2026-10-14,Webinar,Finance,201-500,Director,Asia Pacific,9,9,19,0.2,0,1,1,0,1,77.74,1,1
+OP-00090,2026-09-19,Google Ads,Technology,11-50,Entry,North America,5,3,18,1.9,0,1,0,0,1,196.07,0,0
+OP-00091,2026-10-27,Cold Call,Other,51-200,Entry,Latin America,11,5,15,2.3,1,1,1,1,1,131.98,1,0
+OP-00092,2026-10-24,Google Ads,Finance,51-200,Director,Latin America,6,3,7,2.2,0,0,0,0,1,249.23,0,0
+OP-00093,2026-09-22,Webinar,Other,1000+,Entry,Europe,24,15,58,7.0,1,1,0,1,0,115.96,1,0
+OP-00094,2026-09-29,LinkedIn Ads,Technology,51-200,Senior,Latin America,4,1,8,1.4,0,0,1,0,1,180.52,0,0
+OP-00095,2026-09-20,Google Ads,Finance,1-10,Senior,North America,10,8,13,5.6,1,0,1,0,1,138.26,0,0
+OP-00096,2026-10-22,Cold Call,Retail,51-200,C-Level,North America,4,4,4,0.6,0,0,0,0,1,195.52,0,0
+OP-00097,2026-11-04,Webinar,Manufacturing,1-10,Mid,North America,7,5,15,2.7,0,0,0,0,1,68.9,0,0
+OP-00098,2026-11-20,Google Ads,Technology,501-1000,Entry,North America,9,4,12,3.8,0,0,0,0,1,186.86,1,1
+OP-00099,2026-10-23,Trade Show,Healthcare,1-10,Senior,Asia Pacific,18,10,34,14.2,1,1,1,0,1,281.78,1,1
+OP-00100,2026-09-25,Trade Show,Healthcare,201-500,Senior,North America,6,5,16,0.4,0,0,0,0,1,249.48,1,1
+OP-00101,2026-10-21,LinkedIn Ads,Technology,1-10,Senior,Asia Pacific,2,7,20,2.7,0,0,0,0,1,238.32,1,0
+OP-00102,2026-11-05,Cold Call,Manufacturing,51-200,Senior,Europe,11,7,13,4.3,0,0,0,0,1,236.15,1,0
+OP-00103,2026-10-26,Cold Call,Technology,11-50,Senior,Europe,12,9,12,2.8,0,1,0,0,1,117.93,0,0
+OP-00104,2026-11-27,Google Ads,Technology,501-1000,Senior,Latin America,7,7,27,14.2,1,0,1,0,0,149.06,1,1
+OP-00105,2026-11-22,Trade Show,Healthcare,1000+,Senior,Latin America,9,3,7,2.0,0,0,0,0,1,395.91,1,0
+OP-00106,2026-10-15,Google Ads,Finance,1-10,Senior,Latin America,8,7,28,9.2,1,0,0,1,1,153.07,1,0
+OP-00107,2026-10-04,Google Ads,Education,51-200,Mid,North America,5,7,16,3.5,0,0,0,0,1,84.02,0,0
+OP-00108,2026-09-02,Referral,Finance,201-500,Entry,North America,12,4,14,1.1,0,0,0,1,1,48.59,0,0
+OP-00109,2026-11-22,Cold Call,Other,1-10,Mid,Europe,9,9,17,8.6,0,0,0,1,1,377.83,1,0
+OP-00110,2026-11-21,Email Campaign,Education,1-10,Mid,North America,11,5,16,5.0,0,0,0,0,1,25.47,0,0
+OP-00111,2026-11-28,Google Ads,Healthcare,51-200,Senior,North America,6,4,20,2.8,0,0,0,0,1,77.93,0,0
+OP-00112,2026-10-09,Google Ads,Other,201-500,Entry,Latin America,7,3,12,0.4,0,0,0,0,1,86.65,0,0
+OP-00113,2026-11-11,LinkedIn Ads,Retail,1-10,Mid,Middle East & Africa,8,3,10,0.7,0,0,0,0,1,151.05,0,0
+OP-00114,2026-10-02,Webinar,Technology,51-200,Mid,North America,14,15,35,2.7,0,0,1,0,1,80.2,1,1
+OP-00115,2026-11-22,Cold Call,Education,1-10,Mid,North America,2,6,8,0.8,0,0,0,0,0,100.19,0,0
+OP-00116,2026-09-10,Trade Show,Education,201-500,Director,Europe,6,8,20,2.1,0,0,1,0,1,486.24,0,0
+OP-00117,2026-10-08,Cold Call,Education,1-10,Entry,North America,10,7,17,2.7,0,0,1,0,0,248.99,0,0
+OP-00118,2026-09-11,Trade Show,Other,501-1000,Mid,Latin America,13,5,12,2.9,0,0,0,0,1,338.68,1,1
+OP-00119,2026-11-24,LinkedIn Ads,Finance,201-500,Director,Europe,22,14,36,7.5,1,0,1,0,1,292.04,1,0
+OP-00120,2026-10-22,Cold Call,Technology,51-200,Mid,North America,5,5,16,1.7,0,1,0,0,1,324.84,0,0
+OP-00121,2026-09-14,Email Campaign,Finance,51-200,Entry,Europe,11,11,30,4.1,1,0,0,0,1,44.72,1,0
+OP-00122,2026-09-04,LinkedIn Ads,Manufacturing,501-1000,Mid,Asia Pacific,16,17,42,4.7,1,1,1,0,1,175.02,0,0
+OP-00123,2026-10-09,Webinar,Education,51-200,Senior,Asia Pacific,10,12,16,3.3,1,1,0,0,1,171.19,1,1
+OP-00124,2026-10-27,Trade Show,Technology,11-50,Mid,Europe,5,5,7,2.9,0,1,1,0,1,286.52,1,1
+OP-00125,2026-09-25,Email Campaign,Other,201-500,Mid,Latin America,8,11,21,0.9,1,0,0,1,1,36.69,1,1
+OP-00126,2026-09-11,Email Campaign,Technology,11-50,Director,Asia Pacific,4,1,10,2.6,1,0,0,0,1,42.9,1,1
+OP-00127,2026-11-27,Cold Call,Consulting,1-10,Director,North America,12,10,20,8.1,0,0,0,0,0,199.11,1,0
+OP-00128,2026-09-29,Email Campaign,Other,51-200,Senior,Latin America,12,4,13,1.5,0,0,0,0,1,35.87,1,0
+OP-00129,2026-09-19,Email Campaign,Education,51-200,Senior,Latin America,14,1,20,3.5,0,0,0,0,1,22.92,1,1
+OP-00130,2026-11-16,Cold Call,Other,1-10,Entry,Europe,15,7,27,1.6,1,0,0,0,1,347.11,0,0
+OP-00131,2026-10-19,Cold Call,Manufacturing,11-50,Senior,Asia Pacific,9,6,19,7.8,1,0,0,0,1,343.57,0,0
+OP-00132,2026-09-12,Webinar,Manufacturing,51-200,Mid,Asia Pacific,14,6,26,2.1,0,1,1,0,1,122.57,0,0
+OP-00133,2026-11-17,LinkedIn Ads,Other,1000+,Mid,North America,12,11,32,0.8,0,0,1,0,0,168.93,0,0
+OP-00134,2026-09-20,Website,Consulting,501-1000,Entry,North America,13,4,15,5.4,0,0,0,0,1,38.85,0,0
+OP-00135,2026-09-25,Website,Finance,11-50,Senior,Latin America,3,4,4,1.3,0,0,0,0,0,44.89,0,0
+OP-00136,2026-10-14,Google Ads,Finance,11-50,Mid,North America,6,2,5,0.4,0,0,0,0,1,175.9,0,0
+OP-00137,2026-11-15,Website,Consulting,201-500,Entry,Latin America,14,13,21,7.3,0,1,0,0,1,28.93,1,1
+OP-00138,2026-10-29,Referral,Consulting,1000+,Entry,North America,3,1,9,2.4,0,0,0,0,1,109.13,0,0
+OP-00139,2026-10-10,Google Ads,Technology,1-10,Director,Middle East & Africa,14,10,26,3.4,0,0,0,0,1,111.77,1,1
+OP-00140,2026-10-08,Website,Education,11-50,Senior,North America,11,11,41,9.5,1,0,0,0,1,29.57,1,1
+OP-00141,2026-09-07,Email Campaign,Manufacturing,11-50,Mid,Asia Pacific,4,5,13,1.7,0,0,0,0,1,73.55,0,0
+OP-00142,2026-11-06,Webinar,Technology,1000+,Entry,North America,11,2,18,3.1,0,0,0,0,1,138.05,0,0
+OP-00143,2026-09-13,Website,Finance,501-1000,Senior,North America,7,2,17,2.7,0,1,0,0,1,43.51,0,0
+OP-00144,2026-10-12,Website,Finance,501-1000,Mid,North America,8,1,12,0.7,0,0,0,0,1,54.38,1,1
+OP-00145,2026-09-04,Cold Call,Retail,51-200,Mid,North America,10,5,16,0.8,1,0,1,0,1,201.82,0,0
+OP-00146,2026-11-11,Email Campaign,Other,51-200,Mid,Europe,11,4,16,1.0,0,0,0,0,1,38.88,0,0
+OP-00147,2026-11-07,Cold Call,Healthcare,1-10,Entry,North America,10,7,17,1.1,0,0,1,0,1,142.29,0,0
+OP-00148,2026-09-07,Google Ads,Finance,51-200,Senior,North America,31,18,53,3.9,1,1,1,1,0,164.34,1,1
+OP-00149,2026-11-10,Referral,Technology,1000+,Entry,Latin America,18,12,26,2.8,0,1,1,1,1,74.64,1,1
+OP-00150,2026-10-10,Website,Retail,1-10,Director,Europe,0,2,7,3.8,0,0,0,0,1,40.24,0,0
+OP-00151,2026-09-11,Webinar,Manufacturing,1-10,Entry,North America,6,0,11,2.7,0,1,0,0,1,149.07,1,1
+OP-00152,2026-10-28,Referral,Technology,11-50,Senior,Asia Pacific,11,3,7,0.4,0,0,0,0,1,52.68,0,0
+OP-00153,2026-10-19,Website,Technology,201-500,Entry,Middle East & Africa,9,5,14,1.4,0,0,0,0,1,33.33,0,0
+OP-00154,2026-10-13,Website,Finance,1000+,Director,North America,3,3,19,0.8,0,0,0,0,1,51.38,1,0
+OP-00155,2026-09-05,Webinar,Consulting,51-200,Senior,Asia Pacific,8,10,19,2.7,0,0,0,0,1,65.48,0,0
+OP-00156,2026-10-21,Email Campaign,Consulting,11-50,Senior,Latin America,10,1,16,3.6,0,0,0,0,1,83.88,0,0
+OP-00157,2026-09-30,Email Campaign,Retail,501-1000,Senior,Asia Pacific,14,15,38,2.5,1,0,0,0,1,56.78,1,0
+OP-00158,2026-10-25,Webinar,Finance,11-50,Mid,North America,8,3,15,0.5,0,1,0,0,1,93.77,0,0
+OP-00159,2026-09-05,Referral,Manufacturing,11-50,Director,North America,10,10,22,2.2,1,0,1,0,1,76.83,1,0
+OP-00160,2026-10-08,Webinar,Retail,1-10,Mid,North America,6,4,20,3.9,0,1,0,0,1,80.67,0,0
+OP-00161,2026-09-23,Referral,Retail,51-200,Entry,Latin America,7,2,9,1.7,0,0,0,0,0,51.14,0,0
+OP-00162,2026-09-21,Cold Call,Healthcare,11-50,Mid,North America,3,3,7,1.3,1,0,0,0,0,160.46,1,1
+OP-00163,2026-10-27,Cold Call,Technology,1-10,Entry,North America,9,6,16,3.0,0,0,0,0,0,196.52,0,0
+OP-00164,2026-10-17,LinkedIn Ads,Manufacturing,1000+,Mid,Europe,11,3,5,4.3,0,0,0,0,1,169.11,0,0
+OP-00165,2026-11-17,Google Ads,Finance,11-50,Senior,Latin America,5,4,5,2.0,0,0,0,0,1,109.65,0,0
+OP-00166,2026-10-07,Cold Call,Other,1000+,C-Level,Europe,4,2,6,0.4,0,0,0,0,1,161.18,0,0
+OP-00167,2026-11-19,Google Ads,Consulting,1-10,Mid,North America,14,9,29,12.2,1,1,1,0,1,120.45,0,0
+OP-00168,2026-09-25,Referral,Technology,51-200,Entry,Asia Pacific,10,2,15,3.7,0,0,1,0,1,48.84,1,1
+OP-00169,2026-11-11,Google Ads,Other,1-10,Entry,Latin America,7,4,14,5.1,0,0,0,0,1,207.7,0,0
+OP-00170,2026-10-17,Website,Finance,51-200,Entry,North America,18,14,42,3.8,0,1,1,1,1,30.85,1,1
+OP-00171,2026-11-28,LinkedIn Ads,Retail,51-200,Mid,Europe,5,2,6,0.6,1,0,0,0,1,227.18,0,0
+OP-00172,2026-09-25,LinkedIn Ads,Retail,51-200,Mid,Europe,12,9,12,2.9,0,0,0,1,0,124.34,0,0
+OP-00173,2026-11-19,Website,Finance,11-50,Mid,North America,14,6,22,3.7,0,0,1,0,1,36.63,0,0
+OP-00174,2026-11-10,Cold Call,Technology,501-1000,Senior,Asia Pacific,16,1,15,7.5,0,0,0,0,1,249.08,1,0
+OP-00175,2026-11-21,Google Ads,Healthcare,501-1000,Entry,North America,1,1,4,1.6,0,0,0,0,1,118.7,0,0
+OP-00176,2026-11-09,Website,Technology,1000+,Mid,Europe,17,15,31,4.1,1,0,1,0,1,56.67,0,0
+OP-00177,2026-10-21,Google Ads,Technology,1-10,Director,Latin America,2,7,6,3.0,0,0,1,0,0,113.74,0,0
+OP-00178,2026-09-28,Website,Finance,11-50,Mid,Europe,12,13,28,1.4,1,0,0,1,1,48.57,0,0
+OP-00179,2026-11-08,Email Campaign,Technology,201-500,Mid,Europe,22,14,41,9.6,1,1,1,0,1,64.03,1,1
+OP-00180,2026-10-30,Referral,Finance,501-1000,C-Level,Middle East & Africa,17,19,36,2.1,1,0,1,1,1,61.36,1,1
+OP-00181,2026-11-20,Webinar,Education,11-50,Mid,Europe,43,29,61,9.1,1,1,1,1,1,50.98,1,1
+OP-00182,2026-10-02,LinkedIn Ads,Technology,51-200,Mid,North America,5,4,10,6.4,0,0,0,0,1,231.8,0,0
+OP-00183,2026-10-11,Referral,Finance,51-200,C-Level,North America,16,9,35,2.5,1,0,1,0,1,58.9,1,1
+OP-00184,2026-11-15,LinkedIn Ads,Other,201-500,Mid,Europe,37,13,42,6.2,1,1,1,0,1,141.7,1,0
+OP-00185,2026-09-04,Website,Education,201-500,Mid,Europe,14,11,28,4.0,1,0,1,0,1,29.8,1,0
+OP-00186,2026-10-03,LinkedIn Ads,Technology,201-500,Mid,Asia Pacific,4,5,4,2.2,0,0,0,1,1,228.3,0,0
+OP-00187,2026-09-07,Website,Healthcare,201-500,Mid,Middle East & Africa,9,12,32,6.3,0,0,1,1,0,35.02,1,0
+OP-00188,2026-11-09,Website,Healthcare,11-50,Senior,Latin America,17,12,42,0.2,1,1,1,1,0,33.82,1,1
+OP-00189,2026-11-26,Website,Manufacturing,1-10,Entry,North America,23,13,37,3.0,0,0,1,0,1,31.71,1,0
+OP-00190,2026-09-07,Google Ads,Education,201-500,Mid,Middle East & Africa,0,2,10,0.2,0,0,0,0,1,105.35,1,0
+OP-00191,2026-11-26,Google Ads,Finance,201-500,Entry,Europe,2,5,11,1.9,0,0,0,0,1,151.5,1,1
+OP-00192,2026-11-14,Email Campaign,Retail,1-10,Entry,Asia Pacific,12,2,3,2.5,0,0,1,0,1,29.58,0,0
+OP-00193,2026-10-05,Cold Call,Education,51-200,C-Level,North America,9,11,24,4.2,0,0,0,0,1,299.86,1,1
+OP-00194,2026-10-29,Email Campaign,Healthcare,51-200,C-Level,Europe,13,4,20,3.4,0,0,0,0,1,39.74,0,0
+OP-00195,2026-10-01,Referral,Healthcare,501-1000,Entry,Middle East & Africa,10,9,27,2.9,1,0,0,1,1,103.19,1,1
+OP-00196,2026-11-30,Cold Call,Finance,201-500,Mid,Asia Pacific,10,5,13,5.0,0,0,0,0,1,209.53,0,0
+OP-00197,2026-10-23,Email Campaign,Technology,1000+,Senior,Asia Pacific,3,5,13,1.1,1,0,0,0,0,47.06,0,0
+OP-00198,2026-10-11,Website,Finance,51-200,Senior,Latin America,12,9,22,4.9,0,0,0,0,1,49.67,1,0
+OP-00199,2026-10-08,Website,Retail,1-10,Mid,North America,7,4,5,0.7,1,0,0,1,0,55.74,0,0
+OP-00200,2026-10-09,Referral,Finance,51-200,C-Level,North America,14,6,21,2.0,1,0,0,1,1,58.92,1,1
+OP-00201,2026-09-21,Webinar,Retail,1000+,Mid,North America,2,3,9,2.5,0,0,0,0,1,114.33,1,0
+OP-00202,2026-11-21,Email Campaign,Finance,11-50,Mid,Asia Pacific,10,8,17,2.3,0,0,0,0,1,43.9,1,1
+OP-00203,2026-10-14,Trade Show,Consulting,201-500,Mid,Latin America,10,7,10,2.5,0,0,0,0,0,315.27,0,0
+OP-00204,2026-10-28,Website,Retail,1000+,Senior,North America,14,9,25,1.7,0,0,1,0,1,60.91,0,0
+OP-00205,2026-09-25,Referral,Education,201-500,Senior,Europe,11,15,28,6.1,1,1,0,0,1,80.1,1,1
+OP-00206,2026-10-07,Trade Show,Consulting,1-10,Senior,Asia Pacific,33,24,59,4.5,1,1,1,1,1,363.21,1,1
+OP-00207,2026-10-13,Email Campaign,Other,51-200,Mid,Europe,8,6,9,1.4,0,0,0,0,1,62.73,1,0
+OP-00208,2026-09-01,Webinar,Education,501-1000,Senior,Latin America,8,8,24,2.8,0,0,1,0,1,151.4,1,1
+OP-00209,2026-10-03,Email Campaign,Finance,51-200,C-Level,Middle East & Africa,6,7,19,2.7,0,0,0,0,1,30.88,1,1
+OP-00210,2026-11-27,LinkedIn Ads,Healthcare,1000+,Director,North America,6,7,14,0.6,1,0,0,0,0,153.47,0,0
+OP-00211,2026-11-14,Email Campaign,Consulting,11-50,C-Level,Asia Pacific,29,12,44,5.7,1,1,1,1,1,36.93,1,1
+OP-00212,2026-11-09,Website,Manufacturing,1-10,Entry,North America,7,2,14,3.0,1,0,0,1,0,40.22,1,0
+OP-00213,2026-09-25,Webinar,Other,11-50,C-Level,Europe,21,16,59,7.9,1,1,1,1,1,75.92,1,1
+OP-00214,2026-09-20,Cold Call,Healthcare,201-500,Entry,Europe,17,13,33,6.8,1,0,0,1,1,193.58,1,1
+OP-00215,2026-10-21,LinkedIn Ads,Finance,51-200,Entry,North America,3,3,12,1.2,0,0,0,0,1,96.05,0,0
+OP-00216,2026-10-25,Website,Consulting,51-200,Entry,North America,17,13,28,5.1,1,0,0,1,1,62.88,0,0
+OP-00217,2026-10-17,Webinar,Education,51-200,Senior,North America,24,10,31,5.1,1,1,1,1,1,94.82,0,0
+OP-00218,2026-11-20,LinkedIn Ads,Technology,501-1000,C-Level,Europe,38,15,57,26.2,1,1,1,1,1,162.25,1,1
+OP-00219,2026-11-11,Website,Technology,51-200,Director,Asia Pacific,2,9,18,7.2,1,0,0,0,1,21.33,1,1
+OP-00220,2026-09-02,LinkedIn Ads,Finance,201-500,Senior,Asia Pacific,3,4,13,4.1,0,0,0,0,1,142.01,1,0
+OP-00221,2026-11-21,Website,Finance,51-200,Senior,Latin America,8,1,7,0.9,0,0,0,0,1,37.36,0,0
+OP-00222,2026-11-27,Referral,Retail,1-10,Mid,Europe,15,12,16,1.2,1,0,1,0,1,62.27,1,1
+OP-00223,2026-11-20,Email Campaign,Retail,1-10,Senior,Asia Pacific,2,5,4,1.7,0,0,0,0,0,31.53,0,0
+OP-00224,2026-11-06,Trade Show,Finance,11-50,Senior,North America,6,7,8,1.5,1,0,1,0,1,299.45,0,0
+OP-00225,2026-09-23,Website,Consulting,501-1000,Mid,Europe,7,4,12,3.9,0,0,0,0,1,39.86,0,0
+OP-00226,2026-11-14,Website,Other,51-200,Mid,Europe,6,3,5,0.4,0,0,0,0,1,44.29,1,0
+OP-00227,2026-09-07,Referral,Finance,1-10,Mid,Europe,11,12,33,5.6,1,0,0,0,1,58.33,1,0
+OP-00228,2026-11-24,LinkedIn Ads,Education,501-1000,Entry,North America,6,4,12,2.8,0,0,0,0,1,131.52,1,0
+OP-00229,2026-11-24,Referral,Technology,501-1000,Senior,Latin America,11,8,11,3.4,1,1,0,0,1,69.32,1,1
+OP-00230,2026-11-17,Website,Education,51-200,Senior,Europe,10,7,17,5.1,0,0,0,1,0,30.44,1,1
+OP-00231,2026-09-29,Google Ads,Education,501-1000,C-Level,Latin America,7,7,16,2.8,0,0,0,1,1,172.45,1,0
+OP-00232,2026-11-03,Cold Call,Education,51-200,Mid,Europe,9,0,9,1.3,0,1,0,0,0,160.96,0,0
+OP-00233,2026-10-25,Website,Healthcare,201-500,Mid,Europe,12,6,8,1.3,0,0,0,0,0,53.15,1,0
+OP-00234,2026-10-21,Email Campaign,Technology,1000+,Senior,Europe,10,4,17,0.6,0,0,0,0,1,64.82,0,0
+OP-00235,2026-09-20,Google Ads,Manufacturing,51-200,Entry,Europe,24,10,37,2.5,1,0,1,1,1,166.74,1,1
+OP-00236,2026-10-10,Google Ads,Education,1-10,Senior,Asia Pacific,27,22,65,11.8,1,1,1,1,1,170.0,1,1
+OP-00237,2026-09-27,Website,Healthcare,51-200,C-Level,Europe,15,14,13,3.7,0,0,1,0,1,37.59,1,1
+OP-00238,2026-09-19,Webinar,Technology,1-10,C-Level,Asia Pacific,27,23,45,10.2,1,1,1,1,1,72.56,1,1
+OP-00239,2026-10-20,Website,Technology,51-200,Entry,Asia Pacific,10,4,13,4.3,0,0,0,0,0,53.75,1,0
+OP-00240,2026-09-23,Google Ads,Education,1000+,Mid,North America,5,8,18,2.0,0,0,0,0,1,108.48,0,0
+OP-00241,2026-10-17,Email Campaign,Retail,51-200,Senior,North America,3,0,7,0.7,0,0,0,0,1,41.08,0,0
+OP-00242,2026-10-04,Cold Call,Healthcare,51-200,Senior,North America,12,6,23,5.6,1,0,1,0,1,314.48,1,1
+OP-00243,2026-09-26,Referral,Finance,1000+,C-Level,Europe,4,3,4,1.9,1,0,0,0,1,68.56,1,0
+OP-00244,2026-10-14,Email Campaign,Technology,1-10,Director,Europe,2,3,11,1.3,0,0,0,0,1,50.93,0,0
+OP-00245,2026-11-02,Referral,Healthcare,1000+,Senior,Asia Pacific,2,4,5,1.8,0,1,0,0,1,92.64,1,0
+OP-00246,2026-09-03,Google Ads,Finance,51-200,Senior,North America,7,8,18,2.5,0,0,0,0,1,140.85,1,0
+OP-00247,2026-10-22,Website,Retail,11-50,Director,North America,16,7,25,4.1,1,1,0,1,1,54.98,1,1
+OP-00248,2026-10-08,Google Ads,Technology,501-1000,C-Level,Asia Pacific,6,5,12,2.2,0,0,0,0,1,142.0,0,0
+OP-00249,2026-10-08,Website,Manufacturing,501-1000,Senior,North America,8,3,18,1.6,0,0,0,0,1,25.35,0,0
+OP-00250,2026-10-19,Google Ads,Healthcare,1-10,Mid,Europe,7,6,21,3.3,0,0,0,0,1,181.32,0,0
+OP-00251,2026-11-28,Email Campaign,Manufacturing,51-200,Director,North America,16,9,18,3.4,0,0,0,0,1,65.82,1,0
+OP-00252,2026-10-10,Google Ads,Technology,201-500,Entry,Asia Pacific,7,4,11,3.0,0,0,0,1,1,93.84,0,0
+OP-00253,2026-11-26,Email Campaign,Retail,11-50,Senior,North America,10,6,14,2.7,0,1,0,0,0,25.11,1,1
+OP-00254,2026-11-19,Email Campaign,Retail,11-50,Entry,Europe,6,1,10,3.3,0,0,1,0,1,42.88,0,0
+OP-00255,2026-11-08,Google Ads,Technology,1-10,Senior,North America,12,4,27,1.6,1,0,0,0,1,237.38,0,0
+OP-00256,2026-11-10,Referral,Finance,1000+,Entry,Europe,7,3,13,2.6,0,0,0,0,1,68.28,0,0
+OP-00257,2026-10-24,LinkedIn Ads,Consulting,1-10,Mid,North America,9,7,11,3.2,0,0,1,0,1,126.39,0,0
+OP-00258,2026-11-12,Google Ads,Manufacturing,51-200,C-Level,North America,8,2,14,1.2,0,0,0,0,1,98.51,0,0
+OP-00259,2026-10-13,Email Campaign,Other,1-10,Senior,Asia Pacific,28,15,37,7.1,1,1,0,1,0,43.14,1,1
+OP-00260,2026-09-01,Email Campaign,Healthcare,11-50,Entry,Asia Pacific,15,10,42,5.2,0,1,1,0,1,66.75,1,1
+OP-00261,2026-11-16,Email Campaign,Finance,11-50,Entry,North America,7,1,11,3.4,0,0,0,1,0,35.05,0,0
+OP-00262,2026-11-16,Trade Show,Retail,1000+,C-Level,Latin America,12,7,28,2.9,0,1,0,0,0,411.22,0,0
+OP-00263,2026-10-21,LinkedIn Ads,Education,11-50,Director,Europe,6,4,13,0.6,1,0,0,0,1,70.29,1,0
+OP-00264,2026-10-18,Website,Healthcare,51-200,Senior,North America,3,2,4,4.4,0,0,0,0,1,30.54,1,0
+OP-00265,2026-09-02,Cold Call,Healthcare,501-1000,Mid,North America,11,9,21,1.6,1,0,1,1,1,179.72,0,0
+OP-00266,2026-11-23,Webinar,Manufacturing,51-200,Senior,North America,9,7,18,6.0,0,1,0,0,1,103.34,1,0
+OP-00267,2026-11-20,Website,Other,1-10,Entry,Europe,5,4,4,1.4,0,0,0,0,0,29.61,0,0
+OP-00268,2026-09-08,Google Ads,Technology,51-200,Senior,Europe,22,14,38,3.9,0,0,1,0,0,167.61,1,1
+OP-00269,2026-11-01,LinkedIn Ads,Consulting,51-200,Senior,Europe,8,8,24,0.4,1,0,0,0,1,225.36,0,0
+OP-00270,2026-11-10,Email Campaign,Healthcare,51-200,Senior,Latin America,10,6,20,5.0,0,0,1,0,1,42.13,0,0
+OP-00271,2026-11-08,Cold Call,Technology,1-10,Senior,Europe,42,30,82,36.0,1,1,1,1,1,299.21,1,1
+OP-00272,2026-09-30,Google Ads,Technology,11-50,Entry,Asia Pacific,2,1,6,1.0,0,0,0,0,0,152.8,0,0
+OP-00273,2026-10-19,Trade Show,Finance,11-50,Mid,North America,3,4,14,5.5,0,1,0,0,1,330.46,0,0
+OP-00274,2026-10-24,Cold Call,Other,51-200,Entry,North America,8,3,13,2.4,0,0,1,0,1,246.63,1,1
+OP-00275,2026-11-02,LinkedIn Ads,Education,51-200,Entry,North America,7,2,17,0.8,0,0,0,0,1,182.46,1,0
+OP-00276,2026-11-17,Trade Show,Healthcare,11-50,Mid,Middle East & Africa,7,5,9,8.1,0,0,1,0,1,486.08,1,0
+OP-00277,2026-09-08,Website,Technology,51-200,Mid,Middle East & Africa,6,5,11,1.2,1,0,0,0,1,34.85,0,0
+OP-00278,2026-11-28,LinkedIn Ads,Consulting,1-10,Senior,Europe,7,5,15,2.2,0,0,0,0,1,171.22,1,0
+OP-00279,2026-09-25,Google Ads,Healthcare,201-500,Mid,Asia Pacific,6,5,11,0.7,0,0,0,0,1,154.13,1,0
+OP-00280,2026-10-03,LinkedIn Ads,Retail,51-200,Senior,Asia Pacific,7,5,20,4.0,1,0,1,0,1,208.87,0,0
+OP-00281,2026-10-31,Google Ads,Education,1-10,Mid,Europe,7,11,40,2.7,0,1,1,0,1,203.82,0,0
+OP-00282,2026-11-11,Referral,Technology,201-500,Mid,Europe,17,20,51,3.8,1,1,1,1,0,63.34,1,1
+OP-00283,2026-10-09,Email Campaign,Technology,11-50,Director,Middle East & Africa,2,0,6,2.6,0,0,0,0,1,45.8,0,0
+OP-00284,2026-11-21,Referral,Finance,1000+,Mid,Asia Pacific,9,6,16,6.6,1,0,1,0,1,71.52,1,1
+OP-00285,2026-10-02,LinkedIn Ads,Education,501-1000,Senior,Europe,6,3,4,1.9,0,0,0,0,0,104.17,0,0
+OP-00286,2026-09-25,Google Ads,Consulting,1-10,Mid,North America,2,2,20,2.5,1,0,1,0,0,183.64,0,0
+OP-00287,2026-10-23,Google Ads,Other,201-500,Senior,North America,6,5,9,1.4,0,0,0,0,1,112.72,1,0
+OP-00288,2026-10-26,Google Ads,Finance,501-1000,Entry,Europe,18,8,39,12.1,1,1,0,0,1,260.11,0,0
+OP-00289,2026-10-03,Trade Show,Other,11-50,Mid,North America,18,11,28,0.2,0,1,1,1,1,329.41,1,1
+OP-00290,2026-10-25,Cold Call,Consulting,1-10,Mid,Asia Pacific,17,8,25,6.5,1,0,1,1,1,308.51,1,1
+OP-00291,2026-11-15,Website,Manufacturing,501-1000,Mid,Asia Pacific,14,6,15,2.2,1,0,1,1,0,44.42,1,1
+OP-00292,2026-10-23,Website,Other,51-200,Entry,Asia Pacific,11,6,19,1.7,1,0,1,0,1,77.52,0,0
+OP-00293,2026-11-30,Website,Consulting,11-50,Senior,Europe,22,21,61,12.2,1,1,1,1,1,40.9,1,1
+OP-00294,2026-11-18,Website,Manufacturing,11-50,C-Level,North America,9,8,21,2.0,0,1,0,1,0,42.76,1,1
+OP-00295,2026-10-06,Email Campaign,Consulting,1-10,Mid,North America,18,7,26,3.6,0,0,0,0,1,28.53,0,0
+OP-00296,2026-10-14,Referral,Finance,501-1000,Entry,Asia Pacific,6,1,7,1.4,0,0,0,0,1,185.59,1,1
+OP-00297,2026-11-22,Google Ads,Retail,501-1000,Senior,Asia Pacific,16,22,56,1.9,1,1,0,1,1,147.68,1,0
+OP-00298,2026-11-02,LinkedIn Ads,Other,51-200,C-Level,North America,21,18,43,4.6,1,1,1,1,1,177.2,1,1
+OP-00299,2026-11-03,Cold Call,Manufacturing,1-10,C-Level,Latin America,22,10,45,5.7,0,1,0,1,1,170.7,1,1
+OP-00300,2026-10-23,Cold Call,Finance,201-500,Senior,Middle East & Africa,2,6,12,3.5,0,0,0,0,1,249.88,0,0
+OP-00301,2026-11-23,Website,Retail,51-200,Senior,Middle East & Africa,14,7,18,1.2,0,0,0,0,1,68.91,1,1
+OP-00302,2026-11-17,Google Ads,Education,201-500,Senior,Europe,9,7,14,3.7,1,0,0,0,0,145.95,1,0
+OP-00303,2026-11-08,Cold Call,Education,501-1000,Mid,Asia Pacific,18,12,43,3.0,0,1,1,0,1,234.73,1,0
+OP-00304,2026-09-12,Referral,Education,11-50,C-Level,North America,11,7,19,1.7,0,1,1,0,0,77.88,0,0
+OP-00305,2026-10-28,Cold Call,Healthcare,1-10,Senior,Europe,8,6,15,2.1,1,0,1,0,1,253.94,1,1
+OP-00306,2026-10-26,Referral,Other,1000+,Entry,Europe,15,13,32,2.7,1,1,0,1,1,63.6,1,1
+OP-00307,2026-09-09,LinkedIn Ads,Retail,201-500,Mid,Asia Pacific,15,9,23,3.0,0,1,1,0,1,141.21,0,0
+OP-00308,2026-10-17,Email Campaign,Retail,1-10,C-Level,North America,7,4,8,2.2,0,0,0,0,1,62.16,1,1
+OP-00309,2026-11-15,Trade Show,Finance,201-500,Senior,Europe,5,4,3,3.9,0,0,1,0,0,226.52,0,0
+OP-00310,2026-10-24,Trade Show,Technology,201-500,C-Level,Asia Pacific,9,4,21,2.7,0,1,1,1,0,440.32,1,0
+OP-00311,2026-10-10,Email Campaign,Manufacturing,201-500,Mid,North America,8,7,5,2.4,0,0,0,0,1,37.96,1,1
+OP-00312,2026-09-08,Website,Technology,51-200,Director,Asia Pacific,8,11,17,2.1,0,1,0,1,0,43.11,0,0
+OP-00313,2026-09-06,Cold Call,Consulting,1000+,Entry,North America,4,2,4,4.7,0,0,0,0,0,242.09,0,0
+OP-00314,2026-10-22,Google Ads,Technology,51-200,Mid,Middle East & Africa,5,6,16,3.1,0,0,0,0,1,160.23,0,0
+OP-00315,2026-11-20,Website,Finance,201-500,Entry,Asia Pacific,6,2,7,1.6,0,0,0,0,0,51.37,0,0
+OP-00316,2026-10-07,Webinar,Finance,1-10,Director,Europe,34,21,65,6.6,1,1,1,1,1,106.75,1,0
+OP-00317,2026-10-23,Email Campaign,Retail,501-1000,Entry,Europe,29,13,47,2.7,1,0,0,1,1,36.92,0,0
+OP-00318,2026-10-21,Email Campaign,Retail,501-1000,Entry,Asia Pacific,9,4,18,5.7,0,1,0,0,1,28.1,0,0
+OP-00319,2026-10-02,Referral,Healthcare,1000+,Mid,Europe,6,3,8,2.2,0,0,0,0,1,54.1,1,1
+OP-00320,2026-10-12,Website,Finance,1-10,Director,Asia Pacific,15,6,34,0.3,1,1,1,0,1,22.86,0,0
+OP-00321,2026-09-06,Cold Call,Finance,51-200,C-Level,Asia Pacific,4,5,12,0.3,0,1,0,0,1,261.93,0,0
+OP-00322,2026-09-05,Trade Show,Consulting,11-50,Entry,Asia Pacific,15,19,31,10.4,1,0,0,0,1,303.19,1,0
+OP-00323,2026-11-19,Google Ads,Retail,201-500,Senior,Europe,1,3,8,0.3,0,0,0,0,1,208.9,1,0
+OP-00324,2026-10-18,Email Campaign,Finance,11-50,Senior,Asia Pacific,20,15,29,9.4,1,0,0,1,1,52.61,1,1
+OP-00325,2026-11-20,Cold Call,Finance,501-1000,C-Level,Asia Pacific,5,10,10,2.0,1,0,1,0,1,293.99,0,0
+OP-00326,2026-09-18,LinkedIn Ads,Technology,51-200,Mid,North America,8,3,11,3.4,0,0,0,0,1,175.03,1,0
+OP-00327,2026-11-18,Webinar,Finance,11-50,Mid,Europe,11,4,20,5.7,0,1,1,0,0,102.98,1,0
+OP-00328,2026-10-30,Trade Show,Finance,201-500,Senior,Europe,2,4,9,0.7,0,0,0,1,1,261.95,0,0
+OP-00329,2026-09-09,Referral,Manufacturing,1000+,C-Level,North America,12,7,19,3.4,0,0,1,0,1,54.08,1,1
+OP-00330,2026-10-26,Email Campaign,Consulting,201-500,Mid,Latin America,21,9,49,4.0,1,1,1,1,1,53.55,1,1
+OP-00331,2026-11-27,Webinar,Other,11-50,Senior,Europe,18,14,33,7.0,1,0,0,0,1,92.78,1,1
+OP-00332,2026-11-24,Email Campaign,Consulting,51-200,Mid,Europe,18,16,45,3.9,1,1,0,1,1,63.04,1,0
+OP-00333,2026-09-22,LinkedIn Ads,Healthcare,501-1000,Mid,North America,20,14,39,8.7,1,1,1,1,1,122.19,1,1
+OP-00334,2026-09-26,Google Ads,Technology,51-200,Mid,North America,21,15,30,4.2,0,1,1,1,1,279.04,1,1
+OP-00335,2026-09-07,LinkedIn Ads,Consulting,1000+,Mid,Asia Pacific,10,10,16,5.9,0,0,0,0,1,139.52,1,0
+OP-00336,2026-11-06,LinkedIn Ads,Technology,1-10,Mid,Asia Pacific,18,10,21,11.0,1,0,1,0,0,214.25,1,1
+OP-00337,2026-11-22,Google Ads,Technology,11-50,Director,North America,19,26,63,15.7,1,1,1,1,1,169.62,1,1
+OP-00338,2026-11-22,Website,Finance,51-200,Senior,Asia Pacific,13,10,31,16.3,1,0,1,1,1,39.92,0,0
+OP-00339,2026-11-15,Email Campaign,Retail,1-10,Senior,Asia Pacific,10,9,18,8.7,0,1,0,0,0,59.16,0,0
+OP-00340,2026-11-03,Email Campaign,Retail,201-500,Entry,North America,6,4,6,2.5,0,0,0,0,1,44.1,0,0
+OP-00341,2026-09-03,Cold Call,Retail,501-1000,Senior,Middle East & Africa,17,14,30,2.9,0,1,1,1,1,233.78,0,0
+OP-00342,2026-10-28,Email Campaign,Finance,1-10,C-Level,North America,19,16,30,9.0,1,0,1,1,1,40.67,1,1
+OP-00343,2026-09-26,LinkedIn Ads,Consulting,1000+,Entry,Middle East & Africa,11,12,43,9.9,1,1,0,0,1,110.63,1,0
+OP-00344,2026-11-13,Website,Finance,51-200,Entry,North America,23,14,44,5.4,1,0,1,1,1,37.73,1,1
+OP-00345,2026-11-22,Website,Manufacturing,1000+,Director,Middle East & Africa,22,11,24,3.1,1,0,1,0,1,45.99,1,1
+OP-00346,2026-10-30,Google Ads,Education,11-50,C-Level,Middle East & Africa,7,2,5,3.3,0,0,0,1,1,166.89,0,0
+OP-00347,2026-11-23,LinkedIn Ads,Finance,11-50,Senior,North America,6,2,10,2.1,0,0,0,0,0,211.1,0,0
+OP-00348,2026-11-03,Website,Healthcare,201-500,Senior,Asia Pacific,8,8,14,5.8,0,1,0,1,1,33.06,0,0
+OP-00349,2026-10-11,Cold Call,Healthcare,1-10,Senior,Europe,23,16,31,7.2,1,0,1,1,1,193.18,1,0
+OP-00350,2026-10-16,Website,Education,51-200,C-Level,Middle East & Africa,11,6,14,0.2,0,1,0,0,1,47.95,0,0
+OP-00351,2026-11-21,Email Campaign,Technology,11-50,Entry,Asia Pacific,9,11,25,5.4,1,0,1,0,0,35.09,0,0
+OP-00352,2026-10-10,Webinar,Technology,1000+,Mid,Europe,4,1,5,2.1,0,0,0,0,1,80.81,1,0
+OP-00353,2026-09-26,Google Ads,Finance,11-50,Senior,Europe,13,7,24,5.5,1,0,0,1,1,162.41,1,0
+OP-00354,2026-11-20,Email Campaign,Retail,201-500,Entry,North America,2,0,12,1.6,0,0,0,0,0,49.07,0,0
+OP-00355,2026-10-28,Referral,Other,11-50,Mid,Latin America,7,4,9,2.1,0,0,0,0,1,64.15,0,0
+OP-00356,2026-09-09,Referral,Finance,51-200,Senior,Europe,14,5,22,2.0,1,0,0,0,1,70.75,1,1
+OP-00357,2026-09-26,Website,Manufacturing,1-10,Director,Middle East & Africa,10,1,25,6.3,0,0,0,0,1,50.4,0,0
+OP-00358,2026-11-29,Trade Show,Healthcare,11-50,C-Level,Europe,8,7,16,5.4,0,0,0,0,1,290.37,0,0
+OP-00359,2026-10-20,Cold Call,Manufacturing,1-10,Mid,North America,0,2,8,1.2,0,0,0,0,1,186.68,0,0
+OP-00360,2026-09-14,Website,Finance,51-200,Entry,Europe,10,6,13,1.0,0,1,0,0,1,36.28,0,0
+OP-00361,2026-10-24,Google Ads,Technology,201-500,C-Level,Europe,9,11,18,4.5,0,1,1,1,1,178.26,0,0
+OP-00362,2026-11-08,Cold Call,Finance,1000+,C-Level,Europe,12,9,19,0.8,0,0,1,0,1,390.71,1,0
+OP-00363,2026-11-02,Google Ads,Technology,1000+,Director,Asia Pacific,14,6,21,14.6,0,0,0,1,0,138.57,1,1
+OP-00364,2026-09-26,Website,Healthcare,201-500,Mid,Europe,10,12,23,7.0,0,0,1,0,0,33.5,1,0
+OP-00365,2026-10-10,Cold Call,Healthcare,201-500,Director,Middle East & Africa,8,11,9,6.1,0,0,1,0,1,334.35,1,1
+OP-00366,2026-09-29,Webinar,Finance,1-10,Senior,Europe,19,12,32,2.2,1,0,1,1,1,99.93,1,1
+OP-00367,2026-10-11,LinkedIn Ads,Technology,1000+,Mid,Asia Pacific,13,14,30,15.3,1,0,0,0,1,191.25,0,0
+OP-00368,2026-11-22,Cold Call,Technology,11-50,Mid,Europe,6,5,19,0.5,0,0,0,1,0,306.5,0,0
+OP-00369,2026-11-15,Referral,Healthcare,11-50,Entry,North America,14,6,25,5.2,1,0,1,1,1,82.11,1,1
+OP-00370,2026-10-09,Email Campaign,Technology,201-500,C-Level,North America,15,16,19,3.6,0,0,0,0,1,57.82,1,1
+OP-00371,2026-11-06,Referral,Healthcare,51-200,Director,North America,13,6,16,2.9,1,0,1,0,1,75.11,1,1
+OP-00372,2026-11-23,Email Campaign,Technology,11-50,Mid,North America,4,5,23,0.3,0,0,0,0,1,58.46,0,0
+OP-00373,2026-10-25,Email Campaign,Retail,51-200,Director,Europe,6,5,15,1.2,0,0,0,1,1,35.19,0,0
+OP-00374,2026-11-16,Google Ads,Retail,501-1000,Mid,North America,11,5,22,6.5,0,0,0,0,1,214.1,1,0
+OP-00375,2026-10-25,Email Campaign,Other,51-200,Senior,Asia Pacific,12,6,16,3.9,1,0,0,0,1,36.55,1,1
+OP-00376,2026-10-14,Website,Healthcare,51-200,Senior,Asia Pacific,17,7,44,3.9,0,0,0,1,1,42.21,1,0
+OP-00377,2026-09-04,Trade Show,Retail,1000+,Entry,North America,10,4,15,3.4,0,0,1,0,1,420.81,1,0
+OP-00378,2026-09-15,Referral,Technology,11-50,C-Level,Asia Pacific,10,7,16,1.0,0,0,1,0,0,70.24,0,0
+OP-00379,2026-11-27,Website,Consulting,201-500,Director,North America,2,5,8,0.9,0,0,0,0,1,54.13,0,0
+OP-00380,2026-11-21,Google Ads,Finance,51-200,Mid,Middle East & Africa,25,18,40,13.2,1,1,0,1,1,131.4,0,0
+OP-00381,2026-11-26,Google Ads,Education,51-200,Entry,Middle East & Africa,11,5,11,2.3,1,0,0,0,1,95.67,0,0
+OP-00382,2026-11-16,Website,Technology,1-10,Senior,North America,16,11,29,4.2,0,1,1,1,1,40.89,1,1
+OP-00383,2026-09-09,Google Ads,Technology,501-1000,Senior,Asia Pacific,4,3,3,1.1,0,0,1,0,1,147.15,0,0
+OP-00384,2026-09-18,LinkedIn Ads,Manufacturing,1-10,Senior,Asia Pacific,3,6,8,0.7,0,0,0,0,1,189.07,0,0
+OP-00385,2026-10-14,Referral,Technology,1-10,Entry,North America,15,6,16,2.7,1,0,0,0,1,46.74,0,0
+OP-00386,2026-10-14,Referral,Other,11-50,Mid,North America,19,10,34,6.3,1,1,1,1,1,101.93,0,0
+OP-00387,2026-11-21,Email Campaign,Consulting,501-1000,Mid,Europe,12,10,32,9.6,0,1,1,0,1,38.63,1,0
+OP-00388,2026-11-16,Google Ads,Technology,201-500,Senior,Europe,1,5,9,3.0,1,0,0,0,1,160.04,1,0
+OP-00389,2026-09-10,Trade Show,Manufacturing,1-10,Director,Asia Pacific,7,3,12,2.6,0,1,0,0,1,411.95,1,0
+OP-00390,2026-11-24,Website,Education,1-10,Entry,Europe,6,3,13,1.6,0,0,0,0,1,35.51,0,0
+OP-00391,2026-10-01,Referral,Other,1-10,Mid,North America,2,2,7,0.5,0,0,0,0,1,99.33,0,0
+OP-00392,2026-10-30,Google Ads,Other,1-10,Mid,North America,6,7,14,1.7,0,0,0,0,0,161.26,0,0
+OP-00393,2026-11-05,Cold Call,Manufacturing,1-10,Entry,Latin America,15,6,22,0.8,1,0,0,0,1,226.15,0,0
+OP-00394,2026-11-05,Google Ads,Technology,11-50,Senior,Latin America,6,8,24,0.5,0,1,1,0,0,144.82,1,1
+OP-00395,2026-09-21,Google Ads,Healthcare,51-200,Mid,North America,7,10,19,1.4,0,1,1,0,1,133.56,1,0
+OP-00396,2026-11-29,Cold Call,Technology,11-50,Director,Latin America,4,2,5,2.2,0,0,0,0,1,202.09,1,1
+OP-00397,2026-09-28,Google Ads,Healthcare,501-1000,Director,North America,11,7,6,0.5,0,0,0,0,1,118.8,1,0
+OP-00398,2026-11-01,Cold Call,Education,51-200,Mid,Latin America,6,11,20,3.6,0,0,0,0,1,339.35,0,0
+OP-00399,2026-09-26,Website,Education,11-50,Entry,Latin America,10,8,31,4.8,0,1,1,0,1,48.93,1,1
+OP-00400,2026-09-21,Cold Call,Technology,201-500,C-Level,Europe,30,17,55,13.8,1,1,1,1,1,314.49,1,1
+OP-00401,2026-09-22,Referral,Retail,1-10,Mid,Asia Pacific,16,11,18,3.9,0,1,1,0,1,64.82,1,1
+OP-00402,2026-09-09,LinkedIn Ads,Technology,501-1000,C-Level,North America,7,1,8,3.0,0,0,0,0,1,138.73,0,0
+OP-00403,2026-09-19,Referral,Education,1-10,Senior,North America,15,11,21,6.1,1,0,1,0,0,75.58,1,0
+OP-00404,2026-10-13,Cold Call,Other,201-500,Senior,Europe,11,13,38,4.1,1,0,0,0,1,290.61,0,0
+OP-00405,2026-11-27,Cold Call,Technology,51-200,Director,Latin America,11,5,18,7.9,0,1,0,0,0,326.37,0,0
+OP-00406,2026-09-16,Website,Education,1-10,Mid,North America,17,10,36,20.4,0,0,0,1,1,30.7,1,1
+OP-00407,2026-10-21,Website,Consulting,11-50,Senior,Asia Pacific,6,2,20,1.0,0,1,0,0,1,37.81,0,0
+OP-00408,2026-09-03,LinkedIn Ads,Technology,501-1000,Senior,Latin America,23,17,40,13.8,1,1,1,1,1,102.46,1,1
+OP-00409,2026-10-16,Cold Call,Retail,201-500,Mid,Latin America,11,7,28,2.7,0,1,0,1,1,177.6,1,1
+OP-00410,2026-10-31,Email Campaign,Technology,1-10,C-Level,Asia Pacific,14,8,40,2.7,0,1,1,1,1,47.55,1,1
+OP-00411,2026-09-01,LinkedIn Ads,Finance,1-10,Entry,North America,15,5,9,1.4,0,0,0,0,1,109.88,1,1
+OP-00412,2026-09-07,LinkedIn Ads,Other,501-1000,Mid,North America,9,12,18,4.0,1,0,0,1,0,159.3,1,0
+OP-00413,2026-10-23,Email Campaign,Education,1-10,Mid,North America,4,2,17,1.2,1,0,1,0,1,59.17,1,1
+OP-00414,2026-09-25,Cold Call,Education,201-500,Senior,North America,14,5,23,5.5,0,0,0,1,1,203.9,0,0
+OP-00415,2026-11-17,Referral,Consulting,11-50,Mid,Europe,2,8,17,5.3,0,0,0,0,0,112.06,0,0
+OP-00416,2026-11-12,Website,Healthcare,51-200,Director,Asia Pacific,16,11,43,8.0,1,0,0,1,1,35.35,1,0
+OP-00417,2026-10-23,LinkedIn Ads,Education,11-50,Senior,Europe,44,38,98,30.6,1,1,1,1,1,238.94,1,1
+OP-00418,2026-09-17,Website,Healthcare,11-50,Entry,Middle East & Africa,15,10,23,2.5,1,0,0,0,0,28.41,0,0
+OP-00419,2026-11-06,LinkedIn Ads,Consulting,11-50,Entry,North America,3,3,4,2.6,0,0,0,0,0,208.56,0,0
+OP-00420,2026-11-20,Website,Other,11-50,Senior,Europe,22,7,26,1.7,1,1,0,0,1,39.89,1,0
+OP-00421,2026-11-30,Website,Healthcare,501-1000,Senior,North America,6,13,32,1.1,1,1,1,0,1,29.82,1,0
+OP-00422,2026-10-26,Trade Show,Retail,11-50,Director,Europe,20,12,20,4.8,0,0,1,0,1,470.68,0,0
+OP-00423,2026-10-10,Google Ads,Education,11-50,Entry,Middle East & Africa,11,8,30,1.8,1,1,0,0,0,98.43,1,0
+OP-00424,2026-10-08,Google Ads,Finance,1000+,Entry,North America,21,14,28,7.4,0,0,1,1,0,237.76,0,0
+OP-00425,2026-11-20,Email Campaign,Consulting,1000+,Mid,Asia Pacific,1,6,4,0.7,0,0,0,0,1,33.8,0,0
+OP-00426,2026-11-17,LinkedIn Ads,Consulting,11-50,Mid,North America,15,12,31,0.4,1,0,0,0,1,156.17,0,0
+OP-00427,2026-09-21,Google Ads,Consulting,1-10,Mid,Middle East & Africa,3,4,6,2.5,0,0,0,0,0,154.87,0,0
+OP-00428,2026-09-02,Website,Finance,1000+,Mid,North America,11,6,20,1.6,0,0,0,0,1,35.21,0,0
+OP-00429,2026-10-07,Website,Finance,11-50,Director,Europe,2,2,7,0.3,0,0,0,0,1,36.22,0,0
+OP-00430,2026-11-28,Cold Call,Consulting,201-500,Director,Middle East & Africa,15,11,27,2.0,1,0,0,1,1,331.79,1,1
+OP-00431,2026-11-05,Email Campaign,Consulting,501-1000,Entry,Latin America,26,10,58,0.6,1,0,1,1,1,44.36,1,1
+OP-00432,2026-11-29,Email Campaign,Finance,1-10,Entry,North America,13,9,18,4.3,0,0,0,1,1,48.38,1,1
+OP-00433,2026-09-28,Email Campaign,Manufacturing,1-10,Mid,Europe,8,9,14,3.7,0,0,0,0,1,43.5,0,0
+OP-00434,2026-10-16,Trade Show,Finance,1000+,Senior,Middle East & Africa,13,10,37,5.0,1,1,1,0,1,462.36,1,1
+OP-00435,2026-11-24,Cold Call,Retail,1000+,Entry,Asia Pacific,22,11,47,2.5,1,1,0,1,1,248.42,1,1
+OP-00436,2026-10-16,Google Ads,Retail,1000+,Senior,Europe,13,3,20,2.0,1,0,0,0,1,143.55,1,0
+OP-00437,2026-09-18,Website,Manufacturing,51-200,Senior,Europe,4,1,8,4.6,0,0,0,0,0,32.45,0,0
+OP-00438,2026-10-05,Email Campaign,Finance,51-200,Senior,Europe,0,3,5,0.5,0,0,0,0,1,34.27,0,0
+OP-00439,2026-09-04,Trade Show,Finance,1-10,Director,Europe,7,6,14,0.8,1,0,0,0,0,291.28,1,0
+OP-00440,2026-09-01,LinkedIn Ads,Finance,1-10,Entry,Middle East & Africa,1,3,9,3.4,0,0,0,0,1,247.98,0,0
+OP-00441,2026-10-03,Google Ads,Finance,1-10,Director,Middle East & Africa,11,9,27,4.1,0,0,0,0,1,116.14,0,0
+OP-00442,2026-10-23,Email Campaign,Healthcare,1-10,Senior,North America,16,13,39,2.9,1,1,1,1,1,52.58,1,1
+OP-00443,2026-09-10,Trade Show,Retail,1-10,Director,Europe,18,15,33,6.8,1,0,1,1,1,309.55,1,1
+OP-00444,2026-10-18,LinkedIn Ads,Education,11-50,Entry,Europe,18,9,21,7.6,0,1,0,0,1,153.18,1,0
+OP-00445,2026-09-13,Cold Call,Manufacturing,501-1000,Senior,Middle East & Africa,3,1,5,1.3,0,0,0,0,1,185.94,0,0
+OP-00446,2026-09-13,Email Campaign,Technology,51-200,Mid,North America,16,7,24,19.6,0,0,0,0,0,63.63,1,0
+OP-00447,2026-10-19,Email Campaign,Education,201-500,Mid,Latin America,7,6,13,1.1,0,0,0,1,0,47.95,1,0
+OP-00448,2026-10-24,Website,Finance,501-1000,C-Level,Middle East & Africa,3,6,9,1.0,0,0,1,1,1,25.35,1,1
+OP-00449,2026-10-10,Email Campaign,Other,51-200,Entry,Latin America,17,10,28,6.8,1,0,1,0,1,86.39,1,1
+OP-00450,2026-10-23,Website,Retail,11-50,C-Level,Latin America,2,2,8,0.4,0,0,0,0,1,66.55,0,0
+OP-00451,2026-10-08,Website,Technology,1-10,Entry,North America,4,3,5,1.8,0,0,1,0,0,38.9,1,1
+OP-00452,2026-11-02,Referral,Technology,201-500,Entry,Europe,3,3,9,2.5,0,0,1,0,1,104.95,1,1
+OP-00453,2026-10-13,Cold Call,Retail,501-1000,Senior,North America,14,6,21,2.3,0,0,1,0,1,221.94,0,0
+OP-00454,2026-11-22,Email Campaign,Technology,1-10,Mid,North America,9,4,20,6.1,0,0,0,0,1,27.29,0,0
+OP-00455,2026-09-07,Google Ads,Education,201-500,Director,North America,11,7,25,6.2,0,0,0,0,1,214.99,1,1
+OP-00456,2026-11-29,Google Ads,Manufacturing,51-200,Mid,Europe,10,6,8,3.3,0,0,0,0,1,112.13,0,0
+OP-00457,2026-09-03,Trade Show,Finance,1000+,Director,Asia Pacific,4,3,12,1.5,0,0,1,1,1,280.0,1,0
+OP-00458,2026-11-26,Website,Manufacturing,51-200,Mid,Latin America,12,8,23,4.9,0,0,0,0,1,31.7,0,0
+OP-00459,2026-11-04,Webinar,Healthcare,501-1000,Director,Europe,4,4,14,0.5,0,0,0,0,1,80.85,1,1
+OP-00460,2026-10-16,LinkedIn Ads,Finance,11-50,Director,Asia Pacific,43,33,104,22.6,1,1,1,1,1,280.42,1,1
+OP-00461,2026-10-29,Cold Call,Other,1000+,Mid,North America,20,13,34,2.8,1,1,0,1,1,200.48,0,0
+OP-00462,2026-11-12,Trade Show,Finance,1000+,Director,Asia Pacific,5,6,8,1.8,0,0,0,0,1,378.25,0,0
+OP-00463,2026-11-10,LinkedIn Ads,Finance,1000+,Senior,North America,24,20,48,5.8,1,0,0,1,1,157.74,1,1
+OP-00464,2026-11-24,Webinar,Technology,11-50,Entry,Asia Pacific,10,6,11,4.3,0,1,0,0,1,93.91,1,1
+OP-00465,2026-09-02,Website,Other,11-50,Mid,Europe,11,8,11,6.8,0,0,1,1,0,49.04,1,1
+OP-00466,2026-11-24,Website,Healthcare,51-200,Entry,Europe,12,6,23,3.7,0,0,0,0,1,41.0,1,0
+OP-00467,2026-09-18,Trade Show,Manufacturing,201-500,Entry,Europe,7,6,11,0.9,0,0,0,0,1,377.26,0,0
+OP-00468,2026-10-16,Email Campaign,Retail,201-500,Mid,North America,6,4,11,3.9,1,0,0,0,0,37.31,0,0
+OP-00469,2026-10-03,Google Ads,Other,1000+,Entry,Middle East & Africa,20,13,24,7.6,0,1,1,1,1,196.55,1,0
+OP-00470,2026-10-07,Webinar,Manufacturing,201-500,Senior,Europe,9,6,23,11.2,1,1,0,1,1,78.56,1,1
+OP-00471,2026-11-03,Cold Call,Retail,51-200,Director,Europe,19,8,39,9.3,1,1,1,1,1,231.39,1,1
+OP-00472,2026-10-19,Google Ads,Other,201-500,Entry,Asia Pacific,4,2,8,4.7,0,0,0,0,1,134.85,0,0
+OP-00473,2026-09-22,Email Campaign,Consulting,11-50,Mid,Latin America,7,5,11,0.8,1,0,0,0,1,63.92,0,0
+OP-00474,2026-09-03,Website,Other,1000+,Mid,Europe,4,0,3,1.0,1,0,0,0,1,33.38,0,0
+OP-00475,2026-09-02,Google Ads,Technology,501-1000,Entry,North America,9,6,13,3.7,0,0,0,0,1,81.36,1,0
+OP-00476,2026-09-03,Google Ads,Healthcare,1000+,Senior,North America,6,3,14,0.6,0,0,0,0,1,96.24,1,0
+OP-00477,2026-09-25,Email Campaign,Technology,201-500,Senior,North America,3,6,2,2.7,0,1,0,0,1,37.7,0,0
+OP-00478,2026-10-17,Referral,Consulting,201-500,Senior,North America,15,11,24,5.0,1,0,0,1,1,58.13,1,1
+OP-00479,2026-10-06,Website,Manufacturing,51-200,Mid,Europe,15,12,25,2.8,0,0,1,1,1,29.7,0,0
+OP-00480,2026-10-24,Google Ads,Technology,201-500,Mid,North America,16,11,34,1.6,1,0,1,1,1,214.81,1,1
+OP-00481,2026-10-01,Website,Other,1000+,Mid,North America,7,7,19,6.8,1,0,0,0,1,33.6,1,0
+OP-00482,2026-09-02,Website,Healthcare,51-200,Mid,North America,7,2,13,0.9,0,0,0,0,1,45.86,0,0
+OP-00483,2026-09-15,LinkedIn Ads,Retail,51-200,Senior,North America,11,10,15,1.8,0,1,1,0,1,167.55,0,0
+OP-00484,2026-09-22,Google Ads,Other,11-50,Senior,Asia Pacific,8,6,18,2.9,1,0,1,0,1,140.35,1,0
+OP-00485,2026-09-26,Cold Call,Manufacturing,501-1000,Mid,Europe,7,4,10,0.6,0,0,0,0,1,316.13,0,0
+OP-00486,2026-10-30,Email Campaign,Education,11-50,Senior,North America,12,5,21,1.8,1,0,0,0,1,37.35,0,0
+OP-00487,2026-10-15,Google Ads,Other,1000+,Mid,North America,3,2,3,0.4,0,0,0,0,1,131.49,0,0
+OP-00488,2026-10-06,Email Campaign,Healthcare,1-10,Entry,Asia Pacific,4,4,11,1.9,0,0,0,0,1,46.69,0,0
+OP-00489,2026-10-17,Google Ads,Manufacturing,51-200,Senior,North America,14,3,17,3.2,0,0,0,0,1,184.57,0,0
+OP-00490,2026-11-13,Referral,Finance,1-10,Senior,Middle East & Africa,13,8,28,7.5,1,1,1,0,1,92.82,1,1
+OP-00491,2026-11-05,Website,Technology,501-1000,Mid,North America,9,12,21,7.1,1,0,0,0,1,43.79,1,0
+OP-00492,2026-11-25,Email Campaign,Consulting,1-10,Mid,Asia Pacific,16,10,32,10.2,1,1,1,0,1,41.82,1,1
+OP-00493,2026-11-18,Website,Education,11-50,Entry,Asia Pacific,29,24,54,12.2,1,1,1,1,1,46.13,0,0
+OP-00494,2026-09-09,LinkedIn Ads,Education,201-500,Entry,Europe,2,3,5,0.9,0,1,0,0,1,148.8,1,0
+OP-00495,2026-10-21,Email Campaign,Other,11-50,Mid,Asia Pacific,7,3,10,2.0,0,0,0,0,1,47.45,0,0
+OP-00496,2026-11-26,Website,Retail,201-500,C-Level,Europe,4,2,16,2.9,1,0,0,0,1,26.53,0,0
+OP-00497,2026-10-15,Referral,Retail,501-1000,Senior,North America,21,12,41,1.9,1,1,0,1,1,66.16,1,1
+OP-00498,2026-10-01,LinkedIn Ads,Consulting,1-10,Entry,Europe,5,8,23,6.5,0,0,0,0,1,133.64,0,0
+OP-00499,2026-11-26,Referral,Manufacturing,1000+,Senior,Europe,22,8,21,2.8,1,0,0,1,1,63.91,1,1
+OP-00500,2026-09-12,Google Ads,Technology,501-1000,Entry,Europe,5,6,19,0.4,0,0,0,0,1,142.72,0,0
+OP-00501,2026-11-16,Email Campaign,Other,1000+,Entry,North America,7,2,15,0.8,0,0,0,0,1,37.27,1,0
+OP-00502,2026-10-04,Website,Retail,11-50,Mid,Asia Pacific,34,22,66,5.9,1,1,1,1,1,43.53,1,1
+OP-00503,2026-10-22,Webinar,Manufacturing,201-500,Mid,Latin America,9,3,15,1.8,0,0,0,0,0,127.81,1,1
+OP-00504,2026-09-29,Website,Retail,11-50,Mid,Latin America,11,9,16,0.6,0,1,0,0,1,48.82,1,0
+OP-00505,2026-10-22,Email Campaign,Technology,1-10,Entry,Asia Pacific,2,8,10,3.2,1,0,0,0,1,43.98,1,0
+OP-00506,2026-10-31,Webinar,Finance,51-200,Senior,Asia Pacific,8,8,16,0.5,0,1,0,0,0,104.13,1,0
+OP-00507,2026-11-08,LinkedIn Ads,Technology,1000+,Entry,Latin America,6,8,8,2.8,1,0,0,1,1,215.71,1,1
+OP-00508,2026-09-15,Referral,Healthcare,201-500,Entry,Latin America,11,8,26,8.5,0,0,0,0,1,33.02,1,0
+OP-00509,2026-11-24,Cold Call,Consulting,11-50,Mid,North America,4,3,10,1.2,0,0,0,1,1,180.36,1,1
+OP-00510,2026-10-04,Referral,Technology,1-10,Mid,Europe,6,4,18,2.9,0,0,0,0,1,90.45,1,0
+OP-00511,2026-11-10,Website,Retail,501-1000,C-Level,North America,14,11,28,6.3,1,1,0,0,1,32.93,1,1
+OP-00512,2026-09-22,Website,Technology,201-500,Mid,Asia Pacific,10,7,19,3.1,1,0,1,0,1,37.62,1,0
+OP-00513,2026-11-18,Google Ads,Other,501-1000,Mid,Europe,9,7,26,1.7,0,0,1,1,1,115.45,1,1
+OP-00514,2026-10-24,LinkedIn Ads,Finance,201-500,Entry,North America,7,7,22,5.6,0,0,1,0,1,263.84,0,0
+OP-00515,2026-10-11,Webinar,Manufacturing,51-200,C-Level,Asia Pacific,23,10,25,7.9,1,1,0,1,1,37.46,1,1
+OP-00516,2026-11-26,Cold Call,Technology,1-10,Entry,North America,20,7,35,4.4,1,1,0,1,1,441.67,1,1
+OP-00517,2026-11-07,Webinar,Finance,11-50,Senior,Europe,12,12,28,3.2,0,0,1,1,1,39.27,1,1
+OP-00518,2026-09-11,Cold Call,Manufacturing,1-10,Senior,Middle East & Africa,5,3,15,1.0,0,0,0,0,0,237.19,0,0
+OP-00519,2026-11-16,Referral,Retail,11-50,Entry,North America,8,6,16,6.6,0,0,0,0,1,175.33,1,0
+OP-00520,2026-10-12,LinkedIn Ads,Technology,11-50,Senior,Latin America,4,2,17,0.9,0,0,0,0,1,136.52,0,0
+OP-00521,2026-11-11,Website,Retail,1-10,Mid,North America,18,5,23,3.2,0,0,0,0,1,61.01,0,0
+OP-00522,2026-11-21,Cold Call,Technology,1000+,Senior,North America,11,2,16,0.5,0,0,0,0,0,225.81,1,0
+OP-00523,2026-11-07,Trade Show,Other,1000+,Senior,Asia Pacific,2,3,5,0.4,0,0,1,0,1,208.65,0,0
+OP-00524,2026-11-07,Website,Healthcare,11-50,Mid,Latin America,22,22,50,2.5,0,1,1,1,1,48.5,1,0
+OP-00525,2026-11-26,Website,Technology,501-1000,Director,Asia Pacific,7,3,5,1.1,0,0,0,0,1,36.68,1,1
+OP-00526,2026-11-12,LinkedIn Ads,Healthcare,51-200,Entry,Asia Pacific,15,8,26,2.9,0,0,1,0,1,132.08,0,0
+OP-00527,2026-11-29,Google Ads,Other,501-1000,Director,North America,12,9,14,2.2,0,1,0,1,1,123.74,1,1
+OP-00528,2026-11-29,LinkedIn Ads,Manufacturing,501-1000,Senior,Asia Pacific,5,3,12,4.1,0,1,0,0,1,149.86,0,0
+OP-00529,2026-11-10,Trade Show,Retail,11-50,Mid,Asia Pacific,0,1,10,1.2,0,0,0,1,0,328.91,0,0
+OP-00530,2026-10-10,LinkedIn Ads,Healthcare,51-200,Entry,Europe,12,7,13,2.0,0,0,0,0,1,178.28,1,0
+OP-00531,2026-11-18,Google Ads,Technology,1-10,Mid,North America,1,2,10,2.3,0,1,0,0,1,151.18,1,0
+OP-00532,2026-10-28,Website,Finance,51-200,Mid,Asia Pacific,12,7,16,1.2,0,0,0,1,1,34.44,0,0
+OP-00533,2026-09-12,Email Campaign,Finance,201-500,Director,North America,9,8,18,3.4,0,0,0,0,0,32.29,0,0
+OP-00534,2026-11-16,Google Ads,Technology,11-50,Mid,Europe,9,3,13,1.3,0,0,0,0,0,183.29,0,0
+OP-00535,2026-10-18,Website,Retail,51-200,Senior,Europe,9,6,15,1.7,0,0,0,0,0,36.34,0,0
+OP-00536,2026-11-19,Google Ads,Healthcare,11-50,C-Level,North America,17,12,30,0.4,0,0,1,0,1,161.48,0,0
+OP-00537,2026-09-28,Website,Healthcare,1000+,Director,Latin America,12,9,20,4.2,1,0,0,1,1,53.69,1,1
+OP-00538,2026-10-06,Webinar,Manufacturing,51-200,Senior,North America,16,10,22,4.4,0,1,1,0,1,88.5,1,1
+OP-00539,2026-10-16,LinkedIn Ads,Technology,501-1000,Director,Asia Pacific,4,2,9,0.6,0,0,0,0,1,88.82,0,0
+OP-00540,2026-11-17,Google Ads,Education,1-10,Mid,North America,12,12,26,3.2,0,0,0,0,1,115.53,0,0
+OP-00541,2026-10-16,Cold Call,Education,201-500,Mid,Asia Pacific,6,7,11,3.9,0,0,0,0,1,223.45,0,0
+OP-00542,2026-10-29,Referral,Finance,51-200,C-Level,Europe,6,7,22,1.5,0,1,0,0,1,87.54,1,1
+OP-00543,2026-11-29,Email Campaign,Healthcare,51-200,Entry,Asia Pacific,5,5,4,0.6,0,0,0,0,1,57.14,1,0
+OP-00544,2026-09-29,Referral,Healthcare,1-10,Mid,Latin America,16,7,17,5.2,0,0,0,1,1,69.37,0,0
+OP-00545,2026-10-06,Referral,Retail,201-500,Mid,North America,23,13,37,2.4,1,1,1,1,1,80.56,1,1
+OP-00546,2026-09-12,Google Ads,Education,1000+,Entry,Europe,9,4,15,3.3,0,0,1,0,1,245.61,1,1
+OP-00547,2026-10-03,Referral,Healthcare,201-500,Mid,Latin America,2,1,4,0.7,0,0,0,0,1,48.8,0,0
+OP-00548,2026-10-10,Email Campaign,Manufacturing,51-200,Senior,North America,7,2,12,2.8,0,0,0,0,0,48.16,0,0
+OP-00549,2026-09-12,Website,Retail,11-50,Director,North America,4,2,1,1.8,0,0,0,0,1,43.49,1,0
+OP-00550,2026-09-03,Website,Finance,501-1000,Mid,Europe,7,1,7,6.8,0,0,0,0,1,49.32,1,1
+OP-00551,2026-09-07,Trade Show,Technology,501-1000,Mid,Middle East & Africa,9,3,16,3.8,0,0,0,0,1,398.35,0,0
+OP-00552,2026-11-27,Google Ads,Other,51-200,Entry,Europe,8,8,8,3.4,0,0,0,0,1,137.12,0,0
+OP-00553,2026-10-20,Referral,Consulting,11-50,C-Level,North America,6,5,25,2.4,1,1,0,0,1,75.56,1,0
+OP-00554,2026-09-08,Webinar,Finance,1000+,C-Level,Asia Pacific,21,9,37,2.6,0,1,0,1,1,82.38,1,1
+OP-00555,2026-10-03,Cold Call,Other,51-200,Entry,North America,28,15,43,6.9,1,1,1,0,0,317.92,0,0
+OP-00556,2026-09-08,Email Campaign,Other,51-200,Mid,North America,5,6,6,0.9,0,0,0,0,1,72.04,0,0
+OP-00557,2026-11-03,Cold Call,Education,1000+,Director,North America,11,8,22,3.3,1,0,0,1,1,156.98,1,0
+OP-00558,2026-09-17,Website,Education,501-1000,C-Level,North America,25,14,34,8.2,1,0,1,1,1,53.55,1,1
+OP-00559,2026-11-09,Webinar,Retail,201-500,Senior,Middle East & Africa,2,4,8,2.7,0,0,0,0,1,58.06,1,1
+OP-00560,2026-09-01,LinkedIn Ads,Healthcare,1-10,Entry,Latin America,12,5,14,1.4,0,0,0,0,1,140.09,1,0
+OP-00561,2026-10-01,Email Campaign,Healthcare,201-500,Mid,Latin America,12,8,12,5.4,1,0,1,0,1,40.29,0,0
+OP-00562,2026-09-06,Email Campaign,Other,1-10,Senior,North America,21,10,32,10.1,0,1,0,0,1,48.14,1,0
+OP-00563,2026-09-09,Webinar,Manufacturing,1-10,Entry,Middle East & Africa,17,7,28,1.4,0,1,0,1,1,177.1,1,1
+OP-00564,2026-09-14,Website,Manufacturing,1-10,Entry,Asia Pacific,1,0,8,1.3,0,0,0,0,1,52.32,0,0
+OP-00565,2026-09-15,Email Campaign,Finance,11-50,Senior,North America,2,3,4,1.1,0,1,0,0,1,41.43,0,0
+OP-00566,2026-10-07,Trade Show,Technology,51-200,Entry,Latin America,3,6,10,3.1,0,1,0,0,1,342.69,0,0
+OP-00567,2026-10-05,Website,Other,501-1000,Mid,Asia Pacific,2,2,3,1.3,0,0,0,0,0,46.83,0,0
+OP-00568,2026-11-09,Website,Manufacturing,11-50,Senior,Asia Pacific,9,3,13,5.0,0,0,1,0,1,49.17,0,0
+OP-00569,2026-10-22,Referral,Retail,1000+,Director,Middle East & Africa,4,3,6,0.7,0,0,0,0,0,61.87,1,1
+OP-00570,2026-09-25,Google Ads,Technology,11-50,Senior,North America,10,3,16,4.9,0,0,0,0,1,153.87,0,0
+OP-00571,2026-10-26,Google Ads,Retail,11-50,Mid,North America,3,5,2,1.8,0,0,0,0,1,205.66,0,0
+OP-00572,2026-09-23,Google Ads,Consulting,1000+,Mid,Latin America,7,5,15,1.1,1,0,0,0,0,101.15,1,0
+OP-00573,2026-09-16,Cold Call,Technology,51-200,Mid,North America,5,4,12,0.2,0,0,0,0,1,159.69,0,0
+OP-00574,2026-11-13,Webinar,Healthcare,11-50,Entry,Asia Pacific,11,8,34,4.9,0,1,0,0,1,92.11,0,0
+OP-00575,2026-09-22,Cold Call,Healthcare,201-500,Director,North America,7,11,18,2.1,0,1,0,0,0,366.37,1,0
+OP-00576,2026-11-11,Referral,Technology,201-500,Senior,Europe,7,4,12,1.8,0,0,0,0,1,119.22,0,0
+OP-00577,2026-11-03,Cold Call,Retail,51-200,Entry,Middle East & Africa,4,7,8,2.0,1,0,0,0,1,169.24,1,0
+OP-00578,2026-09-08,Website,Retail,51-200,Entry,North America,9,10,17,5.9,0,0,0,0,1,28.17,0,0
+OP-00579,2026-11-26,Website,Consulting,201-500,Senior,North America,9,3,14,1.2,0,0,0,0,1,42.74,1,1
+OP-00580,2026-09-10,Cold Call,Finance,51-200,Entry,North America,16,18,26,6.9,1,0,0,1,1,275.36,1,1
+OP-00581,2026-11-22,Trade Show,Other,1000+,Director,North America,4,3,4,1.9,0,0,0,0,1,700.39,1,1
+OP-00582,2026-09-25,Referral,Retail,201-500,Entry,Europe,25,17,55,7.2,1,1,1,1,1,63.11,1,1
+OP-00583,2026-10-20,Email Campaign,Education,51-200,Director,North America,11,9,11,1.9,0,0,0,0,1,33.1,1,0
+OP-00584,2026-09-04,Google Ads,Technology,11-50,C-Level,Asia Pacific,20,13,43,0.8,1,1,1,1,1,165.68,1,1
+OP-00585,2026-09-05,LinkedIn Ads,Technology,11-50,Senior,Asia Pacific,7,1,5,1.2,0,0,0,0,1,109.68,0,0
+OP-00586,2026-11-11,Cold Call,Manufacturing,11-50,Entry,Europe,21,10,45,18.5,1,0,1,1,1,257.2,1,1
+OP-00587,2026-09-14,Referral,Technology,11-50,Entry,Europe,21,13,56,2.6,1,0,1,1,1,44.67,1,1
+OP-00588,2026-10-07,LinkedIn Ads,Consulting,51-200,Mid,Europe,8,7,25,3.3,0,0,0,0,1,288.59,0,0
+OP-00589,2026-10-17,Email Campaign,Finance,51-200,Senior,Latin America,2,3,10,1.5,0,1,0,0,1,64.96,0,0
+OP-00590,2026-11-15,Webinar,Education,1-10,Mid,Latin America,33,22,62,18.9,1,1,1,1,1,110.98,1,1
+OP-00591,2026-09-28,Email Campaign,Finance,51-200,Senior,Asia Pacific,7,7,13,1.7,0,0,0,1,1,40.99,0,0
+OP-00592,2026-10-22,LinkedIn Ads,Consulting,11-50,Mid,North America,6,5,9,5.2,0,0,0,0,1,249.65,1,0
+OP-00593,2026-11-18,Email Campaign,Finance,51-200,Senior,North America,10,11,26,6.0,1,0,0,0,1,56.63,1,1
+OP-00594,2026-09-04,Email Campaign,Retail,501-1000,Director,Europe,13,13,18,9.7,0,0,0,0,1,41.16,1,0
+OP-00595,2026-10-28,LinkedIn Ads,Technology,51-200,Senior,North America,3,3,8,3.0,0,0,0,0,1,97.77,0,0
+OP-00596,2026-10-13,Website,Finance,1000+,Senior,North America,8,6,22,3.5,0,0,0,0,1,42.35,0,0
+OP-00597,2026-10-03,Webinar,Healthcare,51-200,Mid,Europe,6,1,8,0.6,0,0,0,0,1,92.98,0,0
+OP-00598,2026-09-24,Referral,Education,1000+,Senior,Latin America,16,17,21,6.3,1,0,1,0,1,38.3,1,1
+OP-00599,2026-11-02,Website,Retail,1000+,C-Level,North America,7,5,23,3.8,0,0,0,0,1,38.73,1,1
+OP-00600,2026-11-13,Webinar,Technology,1-10,Entry,North America,6,2,20,2.1,0,0,0,0,1,118.14,1,1
+OP-00601,2026-09-28,LinkedIn Ads,Manufacturing,1-10,Entry,North America,12,7,18,2.4,0,1,0,0,1,156.78,1,0
+OP-00602,2026-11-15,Email Campaign,Healthcare,1-10,Senior,North America,5,7,12,2.1,0,0,0,0,1,65.73,0,0
+OP-00603,2026-11-18,Webinar,Technology,51-200,Director,Latin America,8,3,10,0.6,0,1,0,1,0,215.32,1,1
+OP-00604,2026-11-27,Google Ads,Finance,11-50,Entry,North America,19,16,34,8.2,0,1,0,1,1,157.22,1,1
+OP-00605,2026-09-04,Google Ads,Healthcare,1-10,C-Level,Europe,17,9,24,9.3,0,1,1,0,1,135.91,1,1
+OP-00606,2026-11-25,Email Campaign,Healthcare,51-200,C-Level,North America,4,2,3,0.6,0,0,0,0,0,49.15,1,0
+OP-00607,2026-09-24,Trade Show,Finance,1000+,Entry,North America,18,11,27,13.3,1,1,1,1,0,223.08,1,1
+OP-00608,2026-10-19,Google Ads,Retail,51-200,Mid,Asia Pacific,12,13,25,9.5,1,0,1,0,1,158.6,1,0
+OP-00609,2026-11-26,LinkedIn Ads,Technology,11-50,Mid,North America,4,3,8,2.3,0,0,1,0,0,199.16,0,0
+OP-00610,2026-11-12,Google Ads,Technology,501-1000,Mid,Europe,8,2,10,0.3,0,0,0,0,1,141.39,0,0
+OP-00611,2026-11-04,Google Ads,Other,51-200,Mid,North America,9,5,16,9.0,0,0,0,0,0,188.04,0,0
+OP-00612,2026-09-02,LinkedIn Ads,Finance,11-50,Director,Middle East & Africa,3,3,10,1.7,0,1,0,0,1,79.51,0,0
+OP-00613,2026-09-07,LinkedIn Ads,Retail,51-200,Senior,Europe,16,17,30,16.9,1,0,0,0,1,212.3,1,0
+OP-00614,2026-11-28,Website,Education,1000+,Entry,Europe,10,1,18,4.0,0,0,0,0,1,72.82,0,0
+OP-00615,2026-10-04,LinkedIn Ads,Retail,11-50,Director,North America,5,3,9,2.4,0,0,0,0,1,161.32,1,0
+OP-00616,2026-11-18,Referral,Finance,11-50,Mid,North America,32,24,68,0.3,1,0,1,1,1,73.21,1,1
+OP-00617,2026-10-17,Google Ads,Retail,1000+,Mid,Latin America,4,4,12,1.5,1,0,0,0,1,250.21,0,0
+OP-00618,2026-10-25,Referral,Manufacturing,11-50,Senior,North America,14,12,42,24.3,0,0,1,1,1,66.11,0,0
+OP-00619,2026-09-22,Google Ads,Other,1-10,Senior,North America,14,12,26,4.7,1,1,1,0,0,87.39,1,0
+OP-00620,2026-10-25,Trade Show,Technology,201-500,Mid,North America,2,1,1,0.5,0,0,1,0,1,330.09,0,0
+OP-00621,2026-10-28,Referral,Healthcare,51-200,Entry,North America,6,6,9,3.3,1,0,0,0,1,64.08,0,0
+OP-00622,2026-09-28,Referral,Other,201-500,Senior,North America,19,13,24,1.8,0,0,0,0,1,57.07,1,0
+OP-00623,2026-10-29,Cold Call,Healthcare,1000+,Entry,Asia Pacific,11,7,33,0.6,1,0,1,0,1,212.31,0,0
+OP-00624,2026-10-10,Trade Show,Other,1-10,Mid,Europe,13,9,17,7.1,0,1,0,0,1,355.66,0,0
+OP-00625,2026-09-14,Cold Call,Retail,201-500,Entry,North America,9,1,25,3.6,0,0,0,1,1,137.71,0,0
+OP-00626,2026-11-20,Website,Finance,51-200,Entry,Europe,14,5,19,6.3,0,0,0,0,1,42.72,1,0
+OP-00627,2026-10-30,Cold Call,Other,51-200,Mid,North America,14,19,55,3.8,0,0,1,0,1,229.73,0,0
+OP-00628,2026-09-05,Cold Call,Manufacturing,1-10,Senior,Middle East & Africa,10,6,22,4.9,1,0,0,0,1,246.17,1,0
+OP-00629,2026-09-12,Website,Technology,51-200,Director,North America,3,6,16,2.9,0,0,0,0,1,32.54,0,0
+OP-00630,2026-10-14,Email Campaign,Education,1-10,Mid,North America,18,10,25,5.8,1,0,1,0,1,48.07,1,0
+OP-00631,2026-09-25,Webinar,Healthcare,1-10,Entry,Middle East & Africa,3,5,14,2.1,0,0,0,0,1,81.78,0,0
+OP-00632,2026-10-21,Webinar,Retail,11-50,C-Level,Europe,4,9,16,5.3,1,1,0,0,1,60.38,1,1
+OP-00633,2026-10-17,Website,Manufacturing,501-1000,Director,North America,8,5,4,2.4,0,0,0,0,1,34.9,1,1
+OP-00634,2026-09-09,Email Campaign,Consulting,501-1000,Senior,Asia Pacific,15,4,14,4.4,1,0,0,0,1,49.34,0,0
+OP-00635,2026-10-25,LinkedIn Ads,Consulting,11-50,Mid,Latin America,17,10,29,2.7,1,1,1,1,1,168.5,1,1
+OP-00636,2026-11-27,Website,Other,1000+,Mid,Europe,33,26,64,2.5,1,1,1,1,1,53.06,1,1
+OP-00637,2026-11-02,LinkedIn Ads,Consulting,11-50,Entry,Europe,14,17,26,4.1,0,1,1,0,1,190.69,0,0
+OP-00638,2026-09-27,Referral,Other,501-1000,Director,Asia Pacific,13,6,10,2.6,0,0,1,0,1,46.76,1,1
+OP-00639,2026-11-08,Referral,Technology,201-500,Mid,North America,15,15,22,3.0,0,1,1,1,1,50.97,1,1
+OP-00640,2026-11-21,Cold Call,Consulting,201-500,Senior,North America,2,1,6,0.9,0,0,0,0,1,129.14,0,0
+OP-00641,2026-11-02,Google Ads,Other,51-200,Director,Europe,8,3,13,5.3,0,0,0,0,0,165.22,1,0
+OP-00642,2026-11-08,Website,Healthcare,51-200,Mid,North America,17,8,29,7.4,1,1,1,1,1,43.48,1,1
+OP-00643,2026-11-16,Webinar,Manufacturing,11-50,Entry,Europe,21,14,49,8.8,1,1,1,1,1,104.51,1,1
+OP-00644,2026-11-29,Email Campaign,Technology,1-10,Director,North America,36,17,56,1.7,1,1,1,1,1,45.1,1,1
+OP-00645,2026-09-02,Website,Finance,11-50,Mid,North America,10,8,24,2.2,1,0,0,1,1,49.92,0,0
+OP-00646,2026-11-20,Webinar,Finance,501-1000,C-Level,North America,1,3,5,3.0,0,0,0,0,1,99.79,0,0
+OP-00647,2026-09-18,Email Campaign,Consulting,1000+,Mid,North America,3,0,7,0.2,0,0,0,0,0,31.08,0,0
+OP-00648,2026-09-05,LinkedIn Ads,Consulting,51-200,Mid,Asia Pacific,11,10,28,4.0,0,0,1,1,1,320.01,1,0
+OP-00649,2026-11-08,Google Ads,Technology,501-1000,Entry,North America,11,6,15,2.7,0,0,0,0,1,216.78,0,0
+OP-00650,2026-11-22,Webinar,Other,51-200,Senior,North America,7,6,15,0.6,1,0,0,0,1,56.01,1,1
+OP-00651,2026-10-21,Google Ads,Other,11-50,Senior,North America,10,7,25,7.5,1,0,1,1,1,126.35,0,0
+OP-00652,2026-10-24,Website,Other,11-50,Senior,North America,6,4,20,4.4,1,0,0,0,0,35.95,1,0
+OP-00653,2026-10-12,Referral,Retail,51-200,Mid,North America,20,12,38,4.2,0,0,1,1,1,89.44,1,1
+OP-00654,2026-11-07,Website,Education,11-50,Senior,Middle East & Africa,30,19,52,3.0,1,1,1,1,1,42.01,1,1
+OP-00655,2026-11-19,Cold Call,Manufacturing,201-500,Director,Asia Pacific,3,4,4,0.5,0,0,0,0,1,275.71,0,0
+OP-00656,2026-11-15,Google Ads,Consulting,1000+,Entry,Europe,8,7,16,4.5,0,1,0,1,0,69.72,0,0
+OP-00657,2026-11-25,Trade Show,Technology,51-200,Director,Europe,7,4,13,0.3,0,0,1,0,0,346.29,0,0
+OP-00658,2026-10-21,Webinar,Other,51-200,Mid,Europe,23,13,29,4.8,1,0,1,1,1,96.92,1,1
+OP-00659,2026-10-19,Website,Finance,11-50,C-Level,North America,5,6,13,1.8,0,0,1,0,1,27.2,1,1
+OP-00660,2026-09-20,LinkedIn Ads,Education,501-1000,Senior,North America,12,12,19,3.9,1,0,1,1,1,191.15,1,1
+OP-00661,2026-11-02,Webinar,Technology,11-50,Entry,North America,11,6,18,3.8,0,0,0,0,1,118.99,0,0
+OP-00662,2026-10-03,Referral,Retail,201-500,Mid,Europe,8,1,22,5.4,1,0,0,0,0,112.1,0,0
+OP-00663,2026-09-26,Website,Technology,1-10,Senior,Middle East & Africa,13,7,19,2.0,0,0,0,0,1,48.32,0,0
+OP-00664,2026-09-17,Cold Call,Manufacturing,1000+,C-Level,Europe,29,13,51,5.0,1,1,0,1,1,227.23,1,1
+OP-00665,2026-10-15,LinkedIn Ads,Technology,51-200,Mid,North America,43,20,85,5.0,1,1,1,1,1,236.18,1,1
+OP-00666,2026-09-25,Trade Show,Healthcare,1-10,Entry,Asia Pacific,5,3,5,0.2,0,0,0,0,1,381.83,0,0
+OP-00667,2026-11-29,Website,Technology,11-50,Director,North America,13,7,27,10.2,0,0,0,1,1,44.87,0,0
+OP-00668,2026-09-09,LinkedIn Ads,Technology,1000+,Entry,North America,8,9,10,1.6,0,0,0,0,1,166.95,1,1
+OP-00669,2026-09-19,Referral,Healthcare,1000+,Mid,Europe,14,14,29,0.7,0,1,0,1,1,101.47,1,1
+OP-00670,2026-11-06,Email Campaign,Education,501-1000,Entry,Latin America,10,8,14,2.1,1,0,0,0,0,50.81,0,0
+OP-00671,2026-11-23,Referral,Retail,501-1000,Senior,Middle East & Africa,20,10,27,9.1,0,0,1,0,1,83.13,1,1
+OP-00672,2026-10-23,Website,Education,11-50,Director,North America,17,7,25,3.1,1,1,0,1,1,51.29,0,0
+OP-00673,2026-11-13,Website,Retail,51-200,Senior,North America,7,6,20,3.5,0,1,0,0,1,43.2,1,1
+OP-00674,2026-11-26,Website,Technology,1000+,Mid,North America,17,12,34,8.4,1,1,1,1,1,29.33,1,1
+OP-00675,2026-11-08,Trade Show,Other,1000+,Mid,North America,14,7,18,8.1,0,0,0,0,1,417.01,1,0
+OP-00676,2026-09-28,Cold Call,Retail,51-200,Senior,Asia Pacific,26,14,38,5.3,1,1,1,1,1,266.95,0,0
+OP-00677,2026-11-21,Webinar,Consulting,201-500,Entry,Latin America,11,3,24,2.0,0,1,0,0,1,90.17,1,1
+OP-00678,2026-11-27,Google Ads,Manufacturing,51-200,C-Level,Latin America,12,6,9,2.1,0,1,0,0,1,174.56,1,1
+OP-00679,2026-11-12,LinkedIn Ads,Technology,1-10,Director,North America,20,14,31,12.2,0,0,1,1,1,204.23,1,1
+OP-00680,2026-09-13,Google Ads,Education,1000+,Mid,North America,27,13,47,27.8,1,0,1,1,1,116.93,1,1
+OP-00681,2026-11-02,Referral,Healthcare,1-10,Senior,Latin America,2,3,3,0.3,0,0,0,0,1,62.93,1,0
+OP-00682,2026-09-16,Email Campaign,Consulting,51-200,Entry,North America,7,11,9,0.7,0,0,1,0,1,55.97,1,0
+OP-00683,2026-11-04,Cold Call,Healthcare,51-200,Senior,North America,11,5,12,2.6,0,0,0,0,1,131.21,0,0
+OP-00684,2026-11-12,LinkedIn Ads,Healthcare,1-10,Senior,North America,3,1,7,0.8,0,0,0,0,1,232.89,0,0
+OP-00685,2026-11-30,LinkedIn Ads,Manufacturing,1-10,Senior,North America,18,10,21,3.6,0,1,0,0,0,135.34,1,0
+OP-00686,2026-09-15,Cold Call,Technology,1-10,Senior,North America,10,4,14,4.8,1,0,0,0,1,172.94,0,0
+OP-00687,2026-10-24,Trade Show,Consulting,51-200,Entry,North America,18,13,26,2.3,1,1,1,0,1,267.25,1,1
+OP-00688,2026-10-03,Google Ads,Technology,51-200,Mid,North America,15,11,18,8.0,0,0,0,0,1,173.35,1,0
+OP-00689,2026-11-26,Email Campaign,Retail,201-500,Entry,North America,6,9,15,1.5,0,0,0,0,0,53.29,0,0
+OP-00690,2026-10-27,Website,Education,11-50,Mid,North America,10,10,12,1.1,0,0,1,0,0,65.16,1,0
+OP-00691,2026-11-24,LinkedIn Ads,Retail,51-200,Entry,Europe,6,0,13,0.7,1,0,0,0,1,178.56,1,0
+OP-00692,2026-09-10,Google Ads,Retail,201-500,Mid,Europe,3,3,6,0.8,0,1,0,0,0,212.66,0,0
+OP-00693,2026-11-13,Website,Other,11-50,Mid,Middle East & Africa,8,5,11,3.4,0,0,0,0,1,30.14,1,0
+OP-00694,2026-11-01,Website,Education,51-200,Entry,North America,11,6,8,2.6,0,0,0,0,1,40.92,0,0
+OP-00695,2026-09-21,Webinar,Healthcare,501-1000,Senior,Asia Pacific,18,11,40,9.0,1,0,1,1,1,124.86,1,1
+OP-00696,2026-09-10,Webinar,Manufacturing,11-50,Senior,North America,2,3,2,3.4,0,1,0,0,0,94.64,0,0
+OP-00697,2026-11-30,Email Campaign,Technology,201-500,C-Level,North America,5,4,15,4.1,0,1,0,0,1,76.16,1,0
+OP-00698,2026-11-01,Website,Technology,1-10,Senior,North America,21,15,33,5.8,1,1,0,0,1,37.44,1,1
+OP-00699,2026-10-14,Trade Show,Manufacturing,11-50,Entry,Europe,8,8,20,9.7,0,0,1,1,1,448.86,1,0
+OP-00700,2026-09-01,Website,Consulting,501-1000,Entry,Latin America,6,6,17,2.0,1,0,0,0,0,45.28,1,1
+OP-00701,2026-09-18,Website,Retail,201-500,Entry,Europe,9,4,20,3.6,0,0,0,1,1,35.72,1,1
+OP-00702,2026-09-06,Trade Show,Manufacturing,11-50,Mid,North America,8,4,12,7.4,0,0,0,0,1,469.41,0,0
+OP-00703,2026-10-02,Trade Show,Education,51-200,Senior,North America,10,9,15,5.5,1,1,0,0,1,309.01,1,1
+OP-00704,2026-11-20,Google Ads,Finance,1000+,Senior,Europe,24,12,49,2.3,1,0,1,1,1,165.59,1,0
+OP-00705,2026-09-15,Webinar,Finance,1000+,C-Level,Asia Pacific,16,15,44,14.0,1,1,1,0,1,92.92,0,0
+OP-00706,2026-09-10,Google Ads,Technology,501-1000,Entry,North America,19,13,38,5.8,1,0,1,1,1,168.74,1,1
+OP-00707,2026-09-27,Email Campaign,Consulting,501-1000,Entry,North America,7,8,15,1.1,0,1,1,0,1,34.97,0,0
+OP-00708,2026-11-03,Website,Other,1-10,Entry,Europe,18,7,21,5.9,1,0,1,1,1,27.14,1,1
+OP-00709,2026-09-26,Email Campaign,Technology,201-500,Mid,Europe,5,5,10,2.1,0,0,0,1,1,55.97,1,1
+OP-00710,2026-09-26,Google Ads,Retail,1-10,Senior,Asia Pacific,24,16,46,10.1,1,0,1,1,1,175.95,1,1
+OP-00711,2026-09-27,Email Campaign,Finance,1-10,Entry,Latin America,7,4,19,0.6,0,0,0,0,0,34.9,0,0
+OP-00712,2026-09-19,Cold Call,Finance,51-200,Director,Europe,13,4,27,1.9,1,0,1,0,1,224.68,1,1
+OP-00713,2026-10-02,Google Ads,Finance,51-200,Director,Asia Pacific,14,5,21,1.6,0,0,0,0,1,188.28,1,1
+OP-00714,2026-11-11,Cold Call,Manufacturing,1-10,C-Level,Europe,4,5,16,1.3,1,0,0,0,1,238.94,0,0
+OP-00715,2026-09-24,Cold Call,Technology,1-10,Senior,North America,1,1,5,0.2,1,0,0,0,1,287.32,0,0
+OP-00716,2026-10-29,LinkedIn Ads,Education,201-500,Mid,Europe,9,7,17,6.9,0,0,1,0,1,145.38,0,0
+OP-00717,2026-09-17,Cold Call,Finance,1000+,Mid,Latin America,14,12,27,2.0,1,0,1,0,1,300.77,1,0
+OP-00718,2026-10-27,Email Campaign,Education,51-200,Senior,Europe,4,6,19,3.5,0,1,1,0,0,26.54,0,0
+OP-00719,2026-11-27,Webinar,Other,11-50,Entry,North America,5,6,10,1.5,1,1,0,0,0,74.22,1,1
+OP-00720,2026-11-09,Trade Show,Retail,51-200,Entry,Asia Pacific,4,2,4,1.6,0,0,0,0,1,415.24,0,0
+OP-00721,2026-09-10,Website,Consulting,501-1000,Mid,Middle East & Africa,19,11,32,12.6,0,0,1,1,1,33.76,1,0
+OP-00722,2026-09-21,Referral,Technology,1000+,Senior,Middle East & Africa,9,12,17,0.5,1,0,1,0,1,55.12,1,0
+OP-00723,2026-10-22,Google Ads,Healthcare,1-10,Entry,Asia Pacific,16,12,18,4.5,1,0,0,0,1,117.81,1,1
+OP-00724,2026-09-09,Website,Technology,51-200,Entry,North America,19,8,27,2.3,0,1,1,1,1,57.0,1,1
+OP-00725,2026-10-01,LinkedIn Ads,Finance,1-10,Director,Europe,9,6,13,1.5,0,1,0,0,0,141.17,0,0
+OP-00726,2026-11-02,Website,Consulting,51-200,Mid,North America,6,1,5,0.7,0,0,0,0,1,36.42,1,1
+OP-00727,2026-10-13,Email Campaign,Finance,51-200,Mid,Europe,22,13,29,8.4,1,0,1,1,1,38.3,1,1
+OP-00728,2026-09-13,LinkedIn Ads,Manufacturing,501-1000,Mid,Asia Pacific,4,3,15,6.5,0,0,0,0,1,215.9,0,0
+OP-00729,2026-11-25,Cold Call,Other,11-50,Entry,Europe,4,3,8,1.1,0,1,0,0,1,398.94,0,0
+OP-00730,2026-11-21,Trade Show,Other,51-200,Mid,Europe,8,8,30,4.6,0,1,1,1,1,430.72,1,1
+OP-00731,2026-11-19,Referral,Finance,51-200,Senior,Latin America,27,16,46,6.2,1,0,0,1,1,88.0,0,0
+OP-00732,2026-10-13,Cold Call,Other,501-1000,Mid,North America,6,0,5,2.6,0,0,0,0,0,214.31,1,0
+OP-00733,2026-10-29,Referral,Consulting,1000+,Entry,Asia Pacific,7,9,15,4.6,1,0,0,0,1,66.75,1,0
+OP-00734,2026-11-25,Cold Call,Healthcare,11-50,Senior,North America,15,8,22,4.5,0,0,1,1,0,316.72,1,1
+OP-00735,2026-10-03,Website,Education,11-50,Director,Asia Pacific,8,13,29,3.3,1,0,1,0,1,27.8,1,0
+OP-00736,2026-11-18,Referral,Healthcare,11-50,Entry,North America,9,9,23,2.6,0,0,1,0,1,55.09,1,0
+OP-00737,2026-10-14,Website,Retail,11-50,Entry,North America,17,8,21,1.8,0,0,0,0,1,40.66,0,0
+OP-00738,2026-10-30,Email Campaign,Technology,11-50,Senior,North America,21,7,19,4.1,0,0,0,0,1,102.9,0,0
+OP-00739,2026-09-24,Email Campaign,Retail,11-50,Director,North America,14,15,27,6.7,1,1,1,0,1,66.33,1,1
+OP-00740,2026-11-07,Cold Call,Technology,11-50,Senior,Europe,6,5,13,2.8,0,0,0,0,1,193.58,0,0
+OP-00741,2026-11-01,Google Ads,Manufacturing,501-1000,Director,Europe,13,8,26,0.7,0,0,1,0,1,121.84,1,0
+OP-00742,2026-10-26,Email Campaign,Other,51-200,Senior,North America,1,3,11,1.1,0,0,0,0,0,49.71,1,0
+OP-00743,2026-11-22,Trade Show,Technology,1-10,C-Level,Latin America,14,5,15,3.9,1,0,0,0,0,312.66,1,1
+OP-00744,2026-10-21,Webinar,Consulting,1-10,Senior,North America,39,19,55,11.2,1,1,1,1,1,54.62,1,1
+OP-00745,2026-09-08,LinkedIn Ads,Manufacturing,11-50,C-Level,Asia Pacific,12,7,15,5.8,0,1,0,0,1,164.05,0,0
+OP-00746,2026-10-15,Google Ads,Healthcare,501-1000,Senior,North America,4,4,13,0.7,0,1,0,0,1,147.29,1,0
+OP-00747,2026-09-01,LinkedIn Ads,Retail,11-50,Entry,North America,6,2,13,2.0,0,0,0,0,1,133.56,0,0
+OP-00748,2026-09-11,Webinar,Education,201-500,Senior,Asia Pacific,5,2,5,1.3,0,1,0,0,1,97.07,0,0
+OP-00749,2026-09-24,Google Ads,Retail,51-200,Director,Latin America,10,7,26,3.6,1,0,0,0,1,122.08,0,0
+OP-00750,2026-09-15,LinkedIn Ads,Healthcare,1-10,Entry,North America,10,4,12,3.9,0,0,0,0,1,195.34,0,0
+OP-00751,2026-10-25,LinkedIn Ads,Finance,201-500,Mid,Europe,10,4,5,1.2,0,0,0,0,1,177.33,1,1
+OP-00752,2026-11-19,LinkedIn Ads,Healthcare,51-200,Mid,Europe,20,9,29,3.2,0,0,1,1,1,575.18,1,1
+OP-00753,2026-09-24,Google Ads,Finance,201-500,C-Level,Europe,3,5,12,2.7,0,0,0,0,1,148.58,1,0
+OP-00754,2026-10-23,Referral,Finance,51-200,C-Level,North America,7,3,8,1.0,0,0,0,0,1,110.79,0,0
+OP-00755,2026-10-21,LinkedIn Ads,Technology,1000+,Senior,North America,11,9,15,1.5,0,1,1,0,1,213.51,0,0
+OP-00756,2026-09-16,LinkedIn Ads,Other,1000+,Director,Latin America,50,23,100,11.7,1,1,1,1,1,187.78,1,1
+OP-00757,2026-09-20,Google Ads,Manufacturing,501-1000,Mid,Latin America,8,4,7,1.9,1,0,0,0,1,117.7,0,0
+OP-00758,2026-10-04,Cold Call,Finance,201-500,Senior,North America,9,7,14,6.5,0,0,1,0,1,215.86,0,0
+OP-00759,2026-10-28,Referral,Finance,11-50,Mid,Asia Pacific,18,16,34,4.7,1,1,1,1,1,56.69,1,1
+OP-00760,2026-11-22,Website,Manufacturing,501-1000,Mid,Asia Pacific,10,8,20,1.6,0,0,0,0,1,37.54,0,0
+OP-00761,2026-10-24,Cold Call,Finance,11-50,Senior,Europe,26,17,43,9.7,0,1,1,1,1,426.65,1,1
+OP-00762,2026-11-07,LinkedIn Ads,Consulting,11-50,Mid,Latin America,11,9,14,3.8,0,0,1,1,1,209.55,1,1
+OP-00763,2026-09-12,Website,Consulting,11-50,C-Level,North America,13,14,35,9.2,0,1,1,1,1,48.86,1,1
+OP-00764,2026-11-19,Cold Call,Healthcare,11-50,Senior,Asia Pacific,31,9,61,24.7,1,1,1,1,1,274.72,1,1
+OP-00765,2026-09-17,Referral,Finance,51-200,Entry,North America,8,6,16,2.3,0,1,0,1,1,81.65,0,0
+OP-00766,2026-09-09,Email Campaign,Education,1-10,Mid,Asia Pacific,3,2,5,0.7,0,0,0,0,0,63.51,0,0
+OP-00767,2026-10-10,Email Campaign,Retail,51-200,Mid,Latin America,3,4,8,3.1,0,0,0,0,1,57.68,0,0
+OP-00768,2026-10-07,Website,Retail,501-1000,Mid,Europe,10,6,19,4.1,0,0,0,0,1,32.44,0,0
+OP-00769,2026-09-13,Website,Technology,11-50,Senior,Europe,2,3,2,1.2,0,0,0,0,0,18.72,0,0
+OP-00770,2026-11-01,LinkedIn Ads,Technology,11-50,Senior,Europe,5,1,7,4.7,0,0,0,0,1,306.96,0,0
+OP-00771,2026-09-19,Trade Show,Retail,1000+,Senior,North America,10,4,19,1.8,0,1,1,0,0,376.14,1,1
+OP-00772,2026-09-12,Referral,Education,51-200,Senior,Middle East & Africa,12,8,24,4.0,0,0,1,1,1,57.71,0,0
+OP-00773,2026-11-11,Email Campaign,Retail,51-200,Mid,North America,8,8,17,3.1,0,0,0,0,1,52.24,0,0
+OP-00774,2026-10-23,Webinar,Finance,51-200,Director,Europe,6,5,16,0.3,0,1,0,1,1,87.45,1,1
+OP-00775,2026-10-02,Email Campaign,Healthcare,51-200,Entry,Europe,15,9,15,5.8,0,0,0,0,0,55.22,1,0
+OP-00776,2026-09-07,Website,Finance,1000+,Senior,Latin America,8,7,23,2.2,1,0,1,0,1,35.88,1,0
+OP-00777,2026-11-02,Trade Show,Technology,11-50,Entry,Europe,2,3,10,0.2,0,0,0,0,0,383.76,0,0
+OP-00778,2026-11-21,Trade Show,Consulting,201-500,Director,Asia Pacific,4,5,16,1.9,0,1,0,0,1,517.61,1,0
+OP-00779,2026-09-08,LinkedIn Ads,Finance,201-500,Mid,Europe,11,9,10,1.0,0,1,0,1,1,185.16,0,0
+OP-00780,2026-09-10,Google Ads,Consulting,201-500,Mid,Asia Pacific,12,7,17,1.2,1,0,0,0,1,78.9,0,0
+OP-00781,2026-10-11,Cold Call,Education,11-50,Mid,Latin America,16,12,37,7.6,1,1,1,1,1,235.48,0,0
+OP-00782,2026-09-05,Google Ads,Technology,201-500,Mid,Europe,1,1,7,0.6,0,0,0,1,0,218.23,1,1
+OP-00783,2026-11-04,Webinar,Healthcare,1000+,Senior,North America,3,6,4,1.4,0,1,0,0,1,81.47,0,0
+OP-00784,2026-11-11,Google Ads,Education,51-200,Entry,Europe,25,19,48,6.5,1,1,1,1,1,327.16,1,1
+OP-00785,2026-11-09,Webinar,Healthcare,51-200,Entry,Europe,9,7,18,2.4,1,0,0,1,1,75.25,1,1
+OP-00786,2026-11-12,Website,Finance,1000+,Senior,Europe,4,4,10,1.1,0,0,0,0,0,51.87,0,0
+OP-00787,2026-10-29,Website,Technology,501-1000,Entry,North America,17,10,32,2.0,1,0,0,1,1,49.44,1,1
+OP-00788,2026-09-27,Referral,Other,501-1000,Entry,Latin America,13,13,23,0.5,0,0,0,0,1,52.3,1,1
+OP-00789,2026-09-18,Cold Call,Retail,11-50,Senior,Europe,9,6,19,1.4,0,0,0,0,0,232.62,0,0
+OP-00790,2026-09-02,Email Campaign,Other,11-50,Mid,Latin America,26,17,38,2.4,1,1,1,1,1,67.59,1,1
+OP-00791,2026-09-13,Google Ads,Consulting,1000+,Mid,Asia Pacific,10,4,16,4.9,0,0,0,0,0,188.92,1,0
+OP-00792,2026-10-17,LinkedIn Ads,Healthcare,11-50,Senior,Middle East & Africa,11,7,24,0.8,1,0,0,0,1,325.09,0,0
+OP-00793,2026-11-12,Website,Education,51-200,Mid,North America,33,16,55,4.8,1,1,1,1,1,40.22,1,1
+OP-00794,2026-11-24,Website,Retail,1-10,Entry,Asia Pacific,4,6,12,0.7,0,0,0,0,0,46.74,0,0
+OP-00795,2026-09-30,Cold Call,Consulting,51-200,Senior,North America,17,16,49,3.8,1,1,0,1,1,157.7,0,0
+OP-00796,2026-11-24,Google Ads,Education,51-200,Mid,North America,8,6,23,1.4,0,0,1,1,1,70.12,0,0
+OP-00797,2026-09-09,Webinar,Education,1-10,Entry,North America,7,6,16,1.0,0,0,0,0,1,152.34,0,0
+OP-00798,2026-09-17,Referral,Finance,51-200,Entry,Asia Pacific,9,13,24,2.5,1,0,0,1,0,53.44,1,1
+OP-00799,2026-09-28,Webinar,Finance,1000+,Mid,Latin America,18,14,45,3.0,1,1,1,1,1,107.93,0,0
+OP-00800,2026-10-29,Google Ads,Technology,51-200,Entry,Asia Pacific,15,10,20,4.3,1,0,0,1,0,152.27,0,0
+OP-00801,2026-11-13,Google Ads,Finance,51-200,Mid,Europe,15,12,45,10.1,1,1,1,0,1,219.56,1,1
+OP-00802,2026-09-30,Website,Education,201-500,Director,Asia Pacific,5,2,16,2.9,1,0,0,1,1,45.01,0,0
+OP-00803,2026-11-30,Trade Show,Technology,11-50,Mid,North America,19,16,19,6.7,1,1,1,0,1,391.83,1,1
+OP-00804,2026-11-25,Referral,Retail,1-10,Mid,Europe,8,7,8,0.4,0,0,0,0,0,62.8,0,0
+OP-00805,2026-10-03,Cold Call,Other,501-1000,Entry,North America,9,4,9,2.5,0,0,0,0,1,136.28,1,0
+OP-00806,2026-11-20,LinkedIn Ads,Retail,201-500,Senior,North America,17,15,23,10.2,1,1,0,0,1,144.76,0,0
+OP-00807,2026-09-14,Cold Call,Technology,201-500,Mid,North America,18,20,39,5.6,1,0,1,0,1,156.46,0,0
+OP-00808,2026-11-05,Cold Call,Retail,1000+,Director,North America,16,14,35,0.3,1,0,1,0,1,246.13,1,1
+OP-00809,2026-11-05,Cold Call,Other,501-1000,C-Level,North America,19,3,25,2.3,0,0,0,0,0,201.26,0,0
+OP-00810,2026-11-03,Cold Call,Finance,11-50,Entry,Asia Pacific,4,4,6,4.7,0,1,1,0,1,123.76,0,0
+OP-00811,2026-10-21,Email Campaign,Healthcare,11-50,Senior,Europe,23,24,43,12.9,1,1,1,1,1,27.21,1,1
+OP-00812,2026-09-22,Email Campaign,Technology,201-500,Senior,Europe,11,14,15,3.7,1,0,0,1,1,25.88,1,1
+OP-00813,2026-09-27,Email Campaign,Finance,1-10,Entry,North America,1,2,4,1.0,0,0,0,0,1,23.13,0,0
+OP-00814,2026-10-31,LinkedIn Ads,Finance,11-50,Mid,North America,3,0,5,1.1,0,0,0,0,1,191.69,0,0
+OP-00815,2026-10-23,Cold Call,Education,1-10,Mid,Asia Pacific,19,7,29,1.8,0,1,1,1,1,255.08,1,1
+OP-00816,2026-09-15,Website,Healthcare,201-500,Director,Latin America,13,8,20,1.7,0,0,0,0,1,39.31,0,0
+OP-00817,2026-09-07,Google Ads,Technology,1000+,Mid,Middle East & Africa,20,12,32,7.3,0,0,0,0,1,142.65,0,0
+OP-00818,2026-10-24,Cold Call,Technology,11-50,Entry,Latin America,20,9,38,8.0,1,0,1,0,1,181.34,0,0
+OP-00819,2026-11-29,Website,Manufacturing,201-500,Senior,North America,0,1,4,0.3,0,0,0,0,0,43.48,0,0
+OP-00820,2026-09-24,Website,Finance,11-50,Entry,North America,7,1,14,5.3,0,0,0,0,1,55.6,0,0
+OP-00821,2026-10-22,Trade Show,Retail,11-50,Director,Middle East & Africa,13,13,27,0.7,0,1,1,0,1,669.13,1,1
+OP-00822,2026-11-29,Google Ads,Healthcare,11-50,Mid,Asia Pacific,6,10,24,7.9,1,0,1,0,1,127.34,0,0
+OP-00823,2026-09-13,Google Ads,Other,1-10,Entry,North America,13,6,28,4.9,1,0,0,0,1,138.13,0,0
+OP-00824,2026-11-21,Webinar,Retail,501-1000,Mid,North America,12,6,37,4.6,1,1,1,0,1,72.88,0,0
+OP-00825,2026-09-17,Google Ads,Manufacturing,201-500,Senior,Europe,4,2,5,0.2,0,0,0,0,1,91.48,0,0
+OP-00826,2026-09-13,Website,Retail,51-200,Senior,North America,16,20,45,5.1,0,1,0,1,1,38.18,0,0
+OP-00827,2026-11-17,Email Campaign,Finance,501-1000,Senior,North America,21,20,32,3.1,0,1,1,1,1,40.34,1,1
+OP-00828,2026-11-13,Cold Call,Retail,11-50,Senior,North America,20,20,42,6.5,1,0,0,1,1,390.34,1,1
+OP-00829,2026-11-24,Cold Call,Manufacturing,501-1000,Mid,Europe,12,13,42,4.5,1,1,0,1,1,197.27,0,0
+OP-00830,2026-11-03,Webinar,Consulting,501-1000,Entry,Europe,2,3,8,1.8,0,1,0,0,0,103.17,1,1
+OP-00831,2026-10-30,Website,Finance,51-200,Entry,Europe,14,6,14,1.7,0,0,1,0,1,49.3,1,1
+OP-00832,2026-09-15,Email Campaign,Finance,51-200,C-Level,Europe,4,3,7,1.1,0,0,0,0,1,45.9,1,1
+OP-00833,2026-10-06,LinkedIn Ads,Technology,51-200,Director,Asia Pacific,8,2,6,1.5,0,0,0,0,1,156.45,0,0
+OP-00834,2026-09-21,Google Ads,Manufacturing,201-500,Director,Europe,15,15,28,1.0,0,1,0,1,1,93.83,1,1
+OP-00835,2026-09-16,Website,Finance,1-10,Mid,Asia Pacific,11,3,10,5.9,0,0,1,0,1,48.79,0,0
+OP-00836,2026-09-30,LinkedIn Ads,Technology,11-50,Senior,Europe,7,3,7,3.0,0,0,0,0,1,245.2,0,0
+OP-00837,2026-10-21,Website,Consulting,501-1000,Mid,North America,8,1,7,0.7,0,0,0,0,1,36.62,0,0
+OP-00838,2026-09-17,Website,Healthcare,201-500,Director,Middle East & Africa,2,2,4,0.5,0,0,0,0,0,43.49,0,0
+OP-00839,2026-11-12,Cold Call,Manufacturing,1000+,Mid,Europe,18,8,32,5.1,1,1,1,1,1,227.02,1,1
+OP-00840,2026-10-27,Cold Call,Finance,1000+,Entry,North America,25,22,50,2.9,1,1,1,1,1,364.66,1,1
+OP-00841,2026-10-05,Website,Healthcare,1-10,Mid,Latin America,3,7,10,0.9,1,0,1,0,0,41.42,1,1
+OP-00842,2026-09-02,Email Campaign,Education,1-10,Senior,Europe,11,5,27,2.0,1,0,0,0,1,59.93,0,0
+OP-00843,2026-11-18,Trade Show,Education,51-200,Mid,North America,16,19,38,3.8,1,1,1,0,1,371.77,1,1
+OP-00844,2026-11-19,Google Ads,Finance,51-200,C-Level,Middle East & Africa,2,2,6,2.0,1,0,0,0,0,188.66,0,0
+OP-00845,2026-09-30,LinkedIn Ads,Other,11-50,Senior,Europe,6,6,19,2.5,0,0,0,0,1,221.34,1,0
+OP-00846,2026-09-04,Trade Show,Consulting,201-500,Director,Europe,6,6,16,0.6,0,0,0,0,0,410.4,0,0
+OP-00847,2026-10-15,Cold Call,Technology,201-500,Director,Asia Pacific,7,0,1,0.9,0,0,0,0,1,325.67,0,0
+OP-00848,2026-11-30,Webinar,Finance,11-50,Senior,Europe,5,2,11,1.3,1,1,0,0,1,75.62,1,1
+OP-00849,2026-10-09,Webinar,Other,11-50,Senior,Asia Pacific,30,13,30,8.8,1,1,1,1,1,67.56,1,1
+OP-00850,2026-11-29,Website,Finance,501-1000,Mid,Middle East & Africa,13,11,8,1.1,1,1,0,1,1,49.12,1,1
+OP-00851,2026-09-14,Email Campaign,Healthcare,1000+,Entry,Middle East & Africa,18,6,30,6.5,0,1,1,0,1,41.74,0,0
+OP-00852,2026-11-09,Google Ads,Education,201-500,Mid,North America,18,15,33,7.6,1,1,1,1,1,148.6,1,1
+OP-00853,2026-11-04,Email Campaign,Healthcare,11-50,Entry,Latin America,21,21,25,4.5,1,0,0,0,1,30.28,0,0
+OP-00854,2026-10-01,Google Ads,Education,1-10,Entry,North America,12,10,19,7.3,0,1,1,0,1,124.11,1,1
+OP-00855,2026-11-09,Email Campaign,Education,201-500,Mid,North America,12,5,17,3.9,1,0,0,0,1,35.19,0,0
+OP-00856,2026-09-15,Google Ads,Other,51-200,Mid,North America,11,9,34,3.1,0,0,0,0,1,86.3,0,0
+OP-00857,2026-09-22,Google Ads,Healthcare,201-500,Director,Asia Pacific,8,11,8,3.2,0,0,0,0,1,194.65,0,0
+OP-00858,2026-10-03,Trade Show,Manufacturing,51-200,Mid,North America,33,25,81,21.3,1,1,1,1,1,284.0,1,1
+OP-00859,2026-10-31,Website,Finance,1000+,Mid,Asia Pacific,11,4,11,2.1,0,0,0,0,1,45.63,1,1
+OP-00860,2026-10-03,Google Ads,Consulting,11-50,Director,Europe,15,12,26,3.7,1,0,0,1,1,163.87,1,1
+OP-00861,2026-10-09,LinkedIn Ads,Consulting,201-500,Entry,North America,10,6,19,0.2,1,1,0,0,1,148.92,0,0
+OP-00862,2026-11-30,Website,Finance,11-50,Senior,Latin America,15,9,33,1.7,0,0,1,1,1,53.52,1,1
+OP-00863,2026-11-03,Website,Technology,1-10,Mid,Latin America,4,5,15,5.8,0,1,0,0,1,46.8,1,1
+OP-00864,2026-10-04,Email Campaign,Retail,1000+,Mid,North America,10,3,12,2.2,0,0,0,0,1,35.84,1,0
+OP-00865,2026-10-11,Email Campaign,Finance,11-50,Senior,North America,18,17,25,4.6,1,0,1,1,1,33.11,1,1
+OP-00866,2026-09-10,Website,Manufacturing,1-10,Senior,Europe,3,3,18,0.5,0,0,0,0,1,33.61,0,0
+OP-00867,2026-11-04,Google Ads,Finance,501-1000,Entry,North America,12,4,16,8.0,0,0,0,0,0,160.39,1,1
+OP-00868,2026-11-28,Email Campaign,Manufacturing,11-50,Mid,Europe,17,10,37,9.0,0,0,0,0,1,34.42,1,1
+OP-00869,2026-11-30,Cold Call,Manufacturing,201-500,Mid,Middle East & Africa,11,4,23,1.2,1,0,1,0,1,193.33,0,0
+OP-00870,2026-09-02,Email Campaign,Manufacturing,201-500,Entry,North America,9,10,21,3.9,0,0,1,0,1,44.87,0,0
+OP-00871,2026-11-07,Cold Call,Manufacturing,11-50,Senior,Europe,4,10,8,3.4,0,0,0,0,0,493.16,1,0
+OP-00872,2026-10-01,Website,Healthcare,1-10,Entry,Europe,18,7,46,4.3,1,0,1,1,1,31.78,1,1
+OP-00873,2026-09-09,Email Campaign,Technology,1000+,Entry,North America,5,2,6,0.6,0,0,0,0,1,35.08,1,0
+OP-00874,2026-10-21,LinkedIn Ads,Education,1-10,Entry,Europe,20,11,43,10.4,1,1,0,1,1,110.79,1,0
+OP-00875,2026-10-18,Referral,Education,201-500,Entry,North America,5,1,8,1.5,1,0,0,0,0,55.04,0,0
+OP-00876,2026-10-04,Cold Call,Other,51-200,Senior,Europe,22,21,38,3.3,1,1,1,1,1,178.89,0,0
+OP-00877,2026-10-27,LinkedIn Ads,Technology,201-500,Senior,Latin America,4,1,8,3.3,0,0,1,0,1,92.45,0,0
+OP-00878,2026-11-07,LinkedIn Ads,Education,51-200,Entry,Latin America,7,6,14,3.5,0,0,0,0,1,101.96,1,0
+OP-00879,2026-10-12,Webinar,Technology,501-1000,Mid,North America,20,14,35,9.6,1,1,0,1,1,126.24,1,1
+OP-00880,2026-09-11,Website,Manufacturing,1-10,Director,North America,10,6,16,1.2,0,0,0,0,0,47.75,0,0
+OP-00881,2026-09-22,Website,Technology,51-200,Senior,Europe,39,21,62,19.0,1,1,1,1,1,57.64,1,1
+OP-00882,2026-11-07,Cold Call,Technology,1-10,Mid,North America,6,5,6,2.0,1,0,0,0,1,191.42,1,0
+OP-00883,2026-11-01,Trade Show,Finance,11-50,Entry,Europe,7,7,16,2.4,0,0,0,0,1,319.23,1,0
+OP-00884,2026-09-06,Google Ads,Technology,1000+,Senior,Europe,17,18,20,5.1,0,1,0,0,1,140.81,0,0
+OP-00885,2026-09-07,Email Campaign,Retail,1000+,Director,North America,9,10,23,10.9,0,1,1,0,1,38.31,1,0
+OP-00886,2026-09-18,Website,Finance,51-200,Senior,North America,14,14,23,4.5,0,0,0,1,1,48.92,1,1
+OP-00887,2026-11-24,LinkedIn Ads,Technology,51-200,Senior,North America,8,6,11,1.5,1,0,0,0,1,211.42,1,0
+OP-00888,2026-09-28,Email Campaign,Technology,1000+,Entry,Europe,14,14,21,6.9,1,1,0,1,1,40.86,0,0
+OP-00889,2026-10-22,Webinar,Retail,51-200,Mid,North America,11,8,27,2.0,1,1,0,0,0,179.94,1,1
+OP-00890,2026-10-24,Email Campaign,Healthcare,51-200,Mid,Asia Pacific,3,4,6,6.8,0,0,0,0,1,51.41,1,0
+OP-00891,2026-09-30,Website,Manufacturing,501-1000,Senior,Latin America,7,2,13,2.3,0,0,0,0,1,52.47,0,0
+OP-00892,2026-09-10,Cold Call,Finance,51-200,Director,North America,2,4,21,1.3,0,0,0,0,1,233.58,0,0
+OP-00893,2026-09-22,Referral,Education,1-10,Senior,North America,5,1,8,2.4,0,0,0,0,1,64.69,1,0
+OP-00894,2026-09-25,Website,Technology,51-200,Senior,Asia Pacific,9,8,35,2.8,0,0,1,1,1,32.12,1,1
+OP-00895,2026-09-22,Google Ads,Retail,1-10,Senior,North America,28,31,77,8.0,1,1,1,1,1,117.27,1,1
+OP-00896,2026-09-13,Cold Call,Other,51-200,Mid,North America,23,9,33,5.1,0,0,1,1,1,352.57,1,1
+OP-00897,2026-11-28,Website,Consulting,1-10,Mid,North America,13,13,37,3.8,1,1,1,1,1,48.05,1,1
+OP-00898,2026-11-04,Referral,Education,51-200,Senior,North America,12,8,13,1.6,0,0,0,0,1,87.14,1,1
+OP-00899,2026-10-30,Cold Call,Education,1-10,Entry,Europe,22,23,43,3.0,1,1,0,0,1,273.71,0,0
+OP-00900,2026-09-03,Email Campaign,Finance,1-10,Senior,Asia Pacific,27,25,51,4.6,1,0,1,1,1,59.43,1,1
+OP-00901,2026-09-20,Cold Call,Technology,201-500,Senior,North America,6,2,12,2.1,0,0,0,0,1,198.22,0,0
+OP-00902,2026-11-18,Website,Healthcare,11-50,Entry,North America,16,4,12,4.0,0,0,0,0,1,29.15,1,0
+OP-00903,2026-09-18,Email Campaign,Retail,11-50,Senior,Europe,8,9,25,3.1,0,0,0,0,1,37.69,0,0
+OP-00904,2026-11-29,Google Ads,Technology,1-10,Entry,Middle East & Africa,5,3,17,2.1,0,0,0,0,1,222.38,1,0
+OP-00905,2026-09-14,Email Campaign,Healthcare,501-1000,Senior,Latin America,4,7,12,2.5,1,0,0,1,1,52.08,1,1
+OP-00906,2026-09-03,Referral,Finance,51-200,C-Level,Asia Pacific,13,4,20,2.7,0,0,0,0,1,62.53,1,1
+OP-00907,2026-11-09,Website,Technology,501-1000,Director,Europe,23,21,63,1.8,1,1,1,1,1,31.62,1,1
+OP-00908,2026-10-16,Referral,Technology,11-50,Mid,Europe,13,7,25,1.4,1,0,0,0,1,64.29,1,0
+OP-00909,2026-10-06,Email Campaign,Other,1-10,Entry,Europe,8,7,16,1.3,0,0,0,1,1,46.95,1,0
+OP-00910,2026-09-11,LinkedIn Ads,Other,201-500,C-Level,Europe,15,11,20,10.2,1,1,0,1,1,96.93,1,1
+OP-00911,2026-10-07,Website,Education,201-500,Director,Latin America,5,4,7,1.2,0,0,0,0,1,31.55,0,0
+OP-00912,2026-09-30,Google Ads,Other,51-200,Senior,Asia Pacific,15,8,28,4.6,0,0,1,0,1,126.5,0,0
+OP-00913,2026-10-05,Referral,Education,1-10,Entry,North America,6,7,15,1.4,0,0,0,1,1,58.01,1,1
+OP-00914,2026-11-06,Website,Technology,501-1000,Mid,Europe,11,3,22,4.7,1,0,0,1,1,46.29,1,0
+OP-00915,2026-11-28,Website,Finance,201-500,Senior,Latin America,12,9,15,0.9,1,0,0,0,0,31.07,0,0
+OP-00916,2026-09-19,Website,Finance,201-500,Senior,North America,4,5,10,1.9,1,0,1,1,1,31.42,1,1
+OP-00917,2026-09-20,Email Campaign,Other,51-200,Senior,North America,3,2,3,1.9,0,0,0,0,0,54.3,0,0
+OP-00918,2026-10-31,Webinar,Manufacturing,201-500,Mid,Asia Pacific,7,2,6,2.7,0,0,0,0,1,126.06,0,0
+OP-00919,2026-10-24,Website,Retail,51-200,Mid,Europe,10,4,20,6.2,1,0,1,0,1,32.96,0,0
+OP-00920,2026-11-24,Trade Show,Healthcare,501-1000,Senior,Europe,17,9,29,1.6,1,1,0,1,1,277.1,0,0
+OP-00921,2026-11-24,Referral,Other,51-200,Mid,Asia Pacific,14,7,22,5.0,1,0,0,0,1,49.72,0,0
+OP-00922,2026-11-17,Website,Other,201-500,Mid,North America,13,6,24,6.6,0,0,0,0,0,45.91,1,1
+OP-00923,2026-09-25,Cold Call,Retail,1-10,Mid,North America,3,1,9,1.6,0,0,0,0,1,374.77,0,0
+OP-00924,2026-10-11,Email Campaign,Finance,501-1000,C-Level,Europe,8,7,18,2.2,0,0,0,0,1,72.25,1,1
+OP-00925,2026-09-03,Website,Finance,11-50,Entry,Europe,8,9,20,0.8,0,0,0,0,1,27.73,0,0
+OP-00926,2026-11-16,LinkedIn Ads,Finance,501-1000,C-Level,Europe,27,29,44,15.2,1,1,0,1,1,140.85,1,1
+OP-00927,2026-09-21,Webinar,Other,51-200,Entry,Asia Pacific,11,2,12,2.6,0,1,1,0,1,61.45,1,0
+OP-00928,2026-09-20,Email Campaign,Finance,1000+,Entry,Europe,9,3,14,0.9,0,0,0,0,1,55.96,0,0
+OP-00929,2026-11-23,Webinar,Education,501-1000,Entry,Europe,10,5,20,2.8,0,0,0,0,1,128.33,1,0
+OP-00930,2026-10-13,Website,Technology,1000+,Senior,Asia Pacific,8,4,17,4.1,0,0,0,0,1,43.54,1,0
+OP-00931,2026-09-24,Referral,Manufacturing,51-200,Entry,North America,7,1,14,1.9,0,0,0,0,1,67.29,0,0
+OP-00932,2026-10-08,Trade Show,Manufacturing,201-500,Senior,Asia Pacific,10,1,7,5.1,0,0,1,0,1,270.34,1,1
+OP-00933,2026-11-27,Trade Show,Manufacturing,11-50,Entry,Europe,12,6,21,4.1,0,0,0,0,1,385.22,1,1
+OP-00934,2026-11-08,Referral,Retail,51-200,Mid,North America,15,8,33,13.4,1,0,1,1,1,68.18,1,1
+OP-00935,2026-09-09,LinkedIn Ads,Education,11-50,Director,North America,16,7,29,17.0,1,0,1,0,1,193.2,1,1
+OP-00936,2026-11-06,Email Campaign,Manufacturing,501-1000,Mid,Europe,8,6,17,4.4,0,0,0,0,1,54.68,1,0
+OP-00937,2026-11-10,Website,Retail,501-1000,Entry,North America,12,8,11,3.3,1,0,0,0,1,29.27,1,0
+OP-00938,2026-09-25,Website,Manufacturing,51-200,Director,Europe,19,9,18,1.9,0,0,1,1,1,64.11,1,1
+OP-00939,2026-11-09,Webinar,Education,1-10,Mid,North America,11,8,16,0.9,1,0,0,0,0,113.12,0,0
+OP-00940,2026-11-24,Email Campaign,Healthcare,1-10,Senior,Europe,4,3,9,4.9,0,0,0,0,1,43.86,0,0
+OP-00941,2026-10-23,Google Ads,Education,1000+,Director,Asia Pacific,19,14,29,13.2,1,1,0,1,1,141.91,1,1
+OP-00942,2026-11-24,LinkedIn Ads,Retail,1000+,Entry,Asia Pacific,3,4,11,2.6,0,0,0,0,0,154.24,1,1
+OP-00943,2026-09-05,Referral,Healthcare,1000+,Senior,Asia Pacific,16,12,34,8.3,1,1,1,1,1,43.46,1,1
+OP-00944,2026-10-22,Trade Show,Manufacturing,501-1000,Mid,Latin America,0,2,5,0.5,1,0,0,0,1,230.67,0,0
+OP-00945,2026-10-16,Email Campaign,Technology,1000+,Mid,North America,1,2,11,1.6,0,0,1,0,0,62.9,1,0
+OP-00946,2026-11-19,Email Campaign,Finance,51-200,Director,North America,3,3,14,7.2,0,0,0,1,1,42.42,1,1
+OP-00947,2026-09-19,Cold Call,Healthcare,501-1000,Mid,Europe,18,12,24,2.8,0,0,1,0,1,295.92,0,0
+OP-00948,2026-10-19,Website,Retail,11-50,Senior,Latin America,19,14,32,6.2,1,0,0,0,0,55.76,1,0
+OP-00949,2026-10-13,Trade Show,Technology,51-200,Director,Europe,13,8,20,1.2,0,0,0,0,1,235.52,1,1
+OP-00950,2026-09-09,Referral,Consulting,1-10,Entry,North America,3,4,5,2.4,0,0,0,0,1,66.38,0,0
+OP-00951,2026-10-16,Cold Call,Finance,1-10,Senior,North America,19,26,37,1.3,1,1,1,1,1,227.29,1,1
+OP-00952,2026-09-04,LinkedIn Ads,Technology,11-50,Entry,Latin America,6,2,18,1.4,0,0,0,0,1,226.02,0,0
+OP-00953,2026-09-02,LinkedIn Ads,Manufacturing,11-50,Senior,Latin America,7,8,16,0.9,1,1,0,0,1,144.37,0,0
+OP-00954,2026-11-11,Webinar,Technology,1000+,Entry,Latin America,3,5,3,0.6,0,0,0,0,1,96.17,0,0
+OP-00955,2026-09-11,LinkedIn Ads,Consulting,1-10,Senior,Middle East & Africa,18,13,39,3.1,1,0,1,1,1,215.96,1,1
+OP-00956,2026-10-10,Cold Call,Finance,501-1000,Mid,Europe,12,7,18,3.4,0,0,1,0,1,304.38,1,1
+OP-00957,2026-11-10,Google Ads,Retail,51-200,Mid,Europe,10,12,22,4.0,0,0,1,0,1,117.43,0,0
+OP-00958,2026-10-15,Website,Other,501-1000,Mid,North America,3,6,10,2.2,0,0,0,0,1,27.41,1,0
+OP-00959,2026-11-26,Webinar,Manufacturing,51-200,Mid,Latin America,5,4,13,4.8,1,1,0,0,1,177.83,1,1
+OP-00960,2026-10-18,Cold Call,Technology,201-500,Director,Europe,1,3,8,1.6,0,0,0,0,1,210.75,0,0
+OP-00961,2026-11-07,Cold Call,Technology,501-1000,Senior,North America,5,6,11,1.3,0,0,0,0,1,250.9,0,0
+OP-00962,2026-09-21,Website,Finance,51-200,Director,Asia Pacific,3,1,10,0.7,1,0,0,0,0,25.86,0,0
+OP-00963,2026-10-04,Website,Manufacturing,501-1000,Senior,North America,7,5,21,3.1,1,0,1,0,1,37.11,0,0
+OP-00964,2026-10-28,LinkedIn Ads,Consulting,1000+,Mid,Europe,11,4,25,1.7,0,0,0,0,1,132.99,1,0
+OP-00965,2026-09-13,Email Campaign,Manufacturing,501-1000,Entry,Latin America,10,3,12,1.5,0,0,0,0,0,49.52,0,0
+OP-00966,2026-11-05,LinkedIn Ads,Consulting,1000+,Director,North America,8,0,10,1.4,0,0,1,1,1,170.57,1,1
+OP-00967,2026-11-18,Website,Technology,51-200,Entry,Europe,48,35,90,20.7,1,1,1,1,1,35.34,1,1
+OP-00968,2026-10-09,Webinar,Finance,201-500,Mid,Asia Pacific,5,2,17,4.4,0,1,1,1,1,129.17,1,1
+OP-00969,2026-10-14,LinkedIn Ads,Finance,201-500,Senior,North America,10,12,34,6.4,1,0,0,0,1,186.47,1,1
+OP-00970,2026-11-04,Webinar,Healthcare,1-10,Senior,North America,5,4,11,1.7,0,0,0,0,1,137.87,1,0
+OP-00971,2026-10-02,Website,Manufacturing,501-1000,C-Level,North America,9,11,38,2.3,0,0,1,1,0,21.18,0,0
+OP-00972,2026-09-02,Webinar,Finance,1-10,Mid,North America,4,5,8,1.6,0,0,0,0,1,49.3,1,0
+OP-00973,2026-09-04,Webinar,Education,201-500,Senior,Europe,5,4,16,1.6,0,1,0,0,1,89.6,0,0
+OP-00974,2026-11-10,Cold Call,Technology,501-1000,Mid,Middle East & Africa,6,2,11,2.4,0,0,0,0,0,236.24,0,0
+OP-00975,2026-10-20,Cold Call,Finance,501-1000,Director,Asia Pacific,9,8,11,3.2,0,0,0,0,1,123.12,1,1
+OP-00976,2026-10-07,Website,Retail,201-500,Mid,North America,4,3,5,0.2,1,0,0,0,1,30.4,0,0
+OP-00977,2026-11-12,Google Ads,Technology,51-200,Director,North America,25,13,31,1.9,0,1,1,0,1,168.41,1,1
+OP-00978,2026-10-28,Cold Call,Manufacturing,501-1000,Mid,North America,6,1,11,2.9,0,0,0,0,1,216.58,0,0
+OP-00979,2026-11-28,Email Campaign,Education,11-50,C-Level,Europe,14,7,33,0.2,0,1,1,0,1,62.59,1,0
+OP-00980,2026-10-02,Website,Healthcare,1-10,Entry,Asia Pacific,7,3,15,1.6,0,0,0,0,1,52.18,0,0
+OP-00981,2026-11-06,LinkedIn Ads,Healthcare,1000+,Senior,North America,9,6,24,3.6,0,0,1,0,1,222.71,0,0
+OP-00982,2026-10-26,Webinar,Retail,51-200,Mid,Europe,9,6,12,1.0,0,0,0,0,1,94.26,0,0
+OP-00983,2026-11-04,LinkedIn Ads,Education,11-50,Senior,North America,4,2,10,0.7,0,0,0,0,1,186.74,0,0
+OP-00984,2026-10-10,Referral,Technology,1-10,Entry,Latin America,7,9,13,2.8,0,0,0,0,1,79.12,0,0
+OP-00985,2026-10-18,LinkedIn Ads,Finance,1-10,Entry,North America,22,14,44,4.6,1,0,0,1,1,129.61,0,0
+OP-00986,2026-11-25,Trade Show,Technology,51-200,Senior,Middle East & Africa,3,0,7,0.7,0,0,0,0,0,552.61,0,0
+OP-00987,2026-09-30,Referral,Technology,11-50,Entry,Latin America,2,3,14,1.0,0,0,1,0,1,37.24,0,0
+OP-00988,2026-11-22,LinkedIn Ads,Manufacturing,501-1000,Senior,Latin America,6,3,8,3.7,0,0,0,0,0,226.34,0,0
+OP-00989,2026-10-30,Google Ads,Retail,51-200,Senior,North America,7,5,13,0.4,0,0,0,0,1,131.03,1,0
+OP-00990,2026-09-25,Google Ads,Finance,1-10,Mid,Latin America,10,4,12,2.8,1,0,1,0,1,147.34,0,0
+OP-00991,2026-09-21,LinkedIn Ads,Other,51-200,Entry,North America,15,7,33,1.0,1,0,0,1,1,129.79,1,0
+OP-00992,2026-09-22,Cold Call,Manufacturing,11-50,Senior,North America,14,12,13,2.5,1,1,0,0,1,212.92,0,0
+OP-00993,2026-09-19,Trade Show,Finance,51-200,Senior,North America,27,12,41,2.2,1,1,1,0,0,204.39,1,1
+OP-00994,2026-09-17,Referral,Education,501-1000,Mid,Asia Pacific,15,11,19,1.9,0,0,0,0,1,68.74,0,0
+OP-00995,2026-09-20,Website,Manufacturing,11-50,Senior,North America,27,12,56,2.3,1,1,1,1,1,26.87,1,1
+OP-00996,2026-10-24,Cold Call,Manufacturing,11-50,Senior,Asia Pacific,18,23,47,4.9,1,1,1,1,1,238.86,1,1
+OP-00997,2026-09-09,Website,Technology,51-200,Senior,Middle East & Africa,22,21,40,11.8,1,1,1,1,1,46.28,1,1
+OP-00998,2026-09-29,Website,Education,51-200,Senior,Europe,22,19,44,6.3,1,1,0,1,1,50.57,1,1
+OP-00999,2026-10-12,Email Campaign,Other,1000+,C-Level,North America,2,3,8,4.1,1,0,0,0,1,51.36,1,0
+OP-01000,2026-11-02,Email Campaign,Other,11-50,Entry,Asia Pacific,25,14,30,2.7,0,0,1,0,1,53.64,0,0
+OP-01001,2026-10-23,Website,Manufacturing,1-10,C-Level,North America,8,6,8,10.4,1,0,0,0,1,63.56,1,1
+OP-01002,2026-11-12,Trade Show,Education,51-200,Entry,Asia Pacific,11,10,21,0.8,1,1,1,0,0,412.28,1,0
+OP-01003,2026-09-14,Email Campaign,Technology,11-50,Mid,Europe,2,3,6,1.4,0,0,0,0,1,48.12,0,0
+OP-01004,2026-11-03,Google Ads,Technology,501-1000,Senior,Europe,4,0,1,0.3,1,0,0,0,0,87.62,0,0
+OP-01005,2026-10-17,Cold Call,Retail,11-50,Mid,Asia Pacific,12,7,14,4.5,0,0,0,0,1,310.94,0,0
+OP-01006,2026-09-22,Referral,Consulting,501-1000,Entry,Europe,3,0,6,1.3,0,0,0,0,1,68.99,0,0
+OP-01007,2026-10-15,Cold Call,Other,1-10,Mid,North America,14,13,15,6.9,0,0,1,0,0,213.45,1,0
+OP-01008,2026-11-13,Website,Healthcare,11-50,Mid,North America,1,4,6,0.7,0,0,0,0,1,36.92,0,0
+OP-01009,2026-11-30,Cold Call,Technology,51-200,C-Level,Latin America,16,10,16,2.5,1,0,0,1,1,256.38,0,0
+OP-01010,2026-10-09,LinkedIn Ads,Healthcare,1000+,Mid,Asia Pacific,6,7,9,2.0,1,0,0,0,1,166.1,1,0
+OP-01011,2026-11-17,Google Ads,Finance,1000+,Mid,North America,5,4,12,1.3,0,0,0,0,1,181.56,0,0
+OP-01012,2026-11-09,Website,Retail,501-1000,Senior,Middle East & Africa,23,24,39,8.2,1,1,1,1,1,42.43,1,0
+OP-01013,2026-11-24,Website,Retail,201-500,Director,North America,13,8,17,2.3,0,0,0,0,1,39.1,1,1
+OP-01014,2026-10-19,Referral,Technology,1000+,Senior,Europe,7,2,10,2.1,0,0,0,0,1,68.52,1,1
+OP-01015,2026-10-18,Cold Call,Retail,51-200,Mid,Asia Pacific,19,11,39,9.0,1,0,1,0,1,283.57,1,0
+OP-01016,2026-11-14,LinkedIn Ads,Consulting,1-10,Mid,Asia Pacific,19,12,32,6.9,1,0,0,1,1,128.85,1,1
+OP-01017,2026-10-16,Cold Call,Retail,201-500,Mid,Middle East & Africa,9,6,23,1.3,1,0,0,0,1,430.28,1,1
+OP-01018,2026-10-13,Webinar,Other,201-500,Mid,Asia Pacific,11,3,8,1.2,0,0,0,0,1,112.21,0,0
+OP-01019,2026-09-24,Webinar,Healthcare,51-200,C-Level,Europe,8,7,16,4.0,0,0,0,0,1,135.48,1,1
+OP-01020,2026-10-14,LinkedIn Ads,Education,201-500,C-Level,Asia Pacific,28,16,48,1.9,1,0,1,1,1,220.18,1,0
+OP-01021,2026-10-30,Referral,Healthcare,1-10,Mid,Europe,1,4,11,3.7,0,0,0,0,1,56.7,0,0
+OP-01022,2026-10-01,Google Ads,Consulting,11-50,Senior,Europe,14,6,15,5.1,0,0,0,0,0,149.32,0,0
+OP-01023,2026-11-01,Webinar,Consulting,11-50,Mid,North America,7,9,25,0.9,0,0,0,0,0,68.72,1,1
+OP-01024,2026-10-28,Website,Consulting,501-1000,Entry,Asia Pacific,8,8,19,7.3,0,0,0,0,1,79.31,1,1
+OP-01025,2026-10-11,LinkedIn Ads,Healthcare,1-10,Mid,Asia Pacific,2,2,2,2.0,1,0,0,0,1,142.34,1,0
+OP-01026,2026-10-24,Website,Finance,51-200,Director,North America,7,3,6,1.6,0,0,0,0,0,32.71,0,0
+OP-01027,2026-11-04,Cold Call,Healthcare,51-200,Entry,North America,9,10,13,2.3,0,0,0,1,1,206.84,1,0
+OP-01028,2026-09-24,Cold Call,Technology,11-50,Senior,Asia Pacific,7,1,11,1.5,0,0,0,0,1,203.38,0,0
+OP-01029,2026-09-17,Email Campaign,Retail,501-1000,Entry,North America,4,7,7,6.0,0,0,0,0,1,35.42,0,0
+OP-01030,2026-11-04,Email Campaign,Finance,1-10,Mid,North America,7,7,20,8.9,0,0,0,0,1,39.44,1,0
+OP-01031,2026-09-25,Cold Call,Consulting,51-200,Senior,Middle East & Africa,45,27,76,11.2,1,1,1,1,1,241.86,1,0
+OP-01032,2026-09-26,Website,Retail,201-500,Director,Asia Pacific,12,5,21,0.9,0,0,0,1,1,29.3,1,1
+OP-01033,2026-11-27,LinkedIn Ads,Technology,1-10,Senior,North America,6,1,8,1.3,0,0,0,0,1,174.57,1,0
+OP-01034,2026-09-08,Cold Call,Education,11-50,Director,Asia Pacific,13,9,23,3.7,1,1,0,0,1,395.47,1,0
+OP-01035,2026-10-07,Cold Call,Other,201-500,Senior,Asia Pacific,9,5,10,2.4,0,0,0,0,1,246.31,1,0
+OP-01036,2026-10-28,Google Ads,Finance,51-200,Mid,North America,2,6,18,4.3,0,0,0,0,1,126.8,1,0
+OP-01037,2026-09-29,Trade Show,Consulting,51-200,Senior,Latin America,16,8,27,4.6,1,0,0,0,0,317.2,0,0
+OP-01038,2026-09-17,Webinar,Healthcare,1000+,Entry,North America,10,6,17,1.5,0,1,1,0,1,105.11,1,1
+OP-01039,2026-09-14,Email Campaign,Education,1-10,Senior,North America,14,7,24,2.4,1,0,0,0,1,69.19,1,1
+OP-01040,2026-09-02,LinkedIn Ads,Healthcare,11-50,Director,Asia Pacific,34,22,57,8.6,1,1,1,1,1,213.75,1,1
+OP-01041,2026-11-20,Google Ads,Retail,501-1000,Director,North America,11,1,13,1.8,0,0,1,0,1,114.65,0,0
+OP-01042,2026-11-27,Trade Show,Finance,11-50,Entry,Asia Pacific,0,3,9,1.9,0,0,0,0,1,281.45,1,0
+OP-01043,2026-09-29,Email Campaign,Technology,501-1000,Entry,Latin America,2,1,6,0.9,0,0,0,0,1,63.23,0,0
+OP-01044,2026-10-15,Website,Manufacturing,1000+,C-Level,Asia Pacific,9,6,12,2.0,0,0,0,0,0,66.27,0,0
+OP-01045,2026-11-26,Webinar,Education,201-500,Senior,North America,6,0,11,6.1,0,1,0,0,0,127.59,1,1
+OP-01046,2026-10-16,Website,Healthcare,1000+,Entry,Asia Pacific,9,3,16,2.8,1,0,0,1,1,57.05,1,1
+OP-01047,2026-11-06,LinkedIn Ads,Other,201-500,Entry,North America,10,5,12,1.3,1,0,1,0,1,131.93,1,0
+OP-01048,2026-09-20,Website,Technology,51-200,Senior,Asia Pacific,8,1,9,0.7,0,0,0,0,1,36.58,0,0
+OP-01049,2026-10-25,Referral,Education,51-200,Mid,North America,9,1,7,0.6,1,0,0,0,1,75.46,0,0
+OP-01050,2026-10-12,Google Ads,Technology,501-1000,Mid,North America,18,12,30,14.6,1,1,0,1,1,132.21,1,1
+OP-01051,2026-10-31,Google Ads,Technology,201-500,Mid,Europe,5,14,26,3.4,1,0,0,1,1,200.13,0,0
+OP-01052,2026-10-26,Website,Technology,201-500,Director,North America,3,2,5,1.2,0,0,0,0,0,36.16,0,0
+OP-01053,2026-11-30,Email Campaign,Healthcare,501-1000,Mid,Middle East & Africa,24,15,29,19.3,1,1,0,1,1,32.93,1,1
+OP-01054,2026-10-15,Google Ads,Healthcare,11-50,C-Level,Europe,10,10,14,0.7,0,0,0,0,1,115.44,1,0
+OP-01055,2026-11-05,Webinar,Manufacturing,501-1000,C-Level,Europe,12,8,29,2.3,1,1,0,0,1,68.1,1,1
+OP-01056,2026-09-29,LinkedIn Ads,Technology,11-50,Mid,North America,16,10,14,4.2,0,1,0,1,1,196.98,1,1
+OP-01057,2026-09-11,Email Campaign,Education,201-500,Director,North America,12,10,17,2.7,0,0,0,0,1,48.96,1,1
+OP-01058,2026-11-01,Cold Call,Healthcare,11-50,Entry,Asia Pacific,8,1,15,1.9,0,0,0,0,1,236.9,0,0
+OP-01059,2026-09-03,Webinar,Other,501-1000,Mid,Asia Pacific,14,11,23,4.3,0,0,1,0,1,115.74,0,0
+OP-01060,2026-09-22,Email Campaign,Other,1-10,C-Level,Europe,5,10,12,1.7,1,0,0,0,1,84.67,1,0
+OP-01061,2026-10-17,Referral,Education,51-200,Senior,Latin America,9,4,11,0.2,0,0,0,0,0,69.54,1,0
+OP-01062,2026-10-27,Website,Finance,1000+,Entry,Latin America,15,9,15,7.1,1,0,1,1,1,35.56,1,1
+OP-01063,2026-09-29,Google Ads,Technology,1000+,Mid,North America,16,15,29,1.7,0,1,1,0,1,158.45,1,1
+OP-01064,2026-09-01,Cold Call,Technology,11-50,Mid,Europe,26,18,46,8.7,1,1,1,1,1,250.1,0,0
+OP-01065,2026-11-28,Google Ads,Consulting,11-50,Mid,Middle East & Africa,7,4,18,1.1,0,0,0,0,1,131.13,1,1
+OP-01066,2026-11-28,Google Ads,Retail,51-200,Senior,Middle East & Africa,7,3,18,4.2,1,0,0,0,1,147.16,0,0
+OP-01067,2026-09-29,Website,Education,1-10,Senior,Middle East & Africa,8,4,14,1.0,0,0,0,0,1,36.02,0,0
+OP-01068,2026-10-04,Website,Healthcare,201-500,Entry,Asia Pacific,15,13,20,4.0,1,1,0,0,1,53.93,1,0
+OP-01069,2026-10-20,Website,Healthcare,51-200,Senior,Latin America,8,5,14,2.8,0,0,0,0,1,30.85,1,1
+OP-01070,2026-10-18,Cold Call,Technology,201-500,C-Level,Latin America,10,1,6,3.4,0,0,0,0,0,244.52,0,0
+OP-01071,2026-10-05,Email Campaign,Other,1000+,Director,North America,3,4,4,0.8,0,0,0,0,0,68.5,0,0
+OP-01072,2026-11-19,Cold Call,Other,51-200,Entry,North America,18,9,32,4.8,1,1,1,0,1,244.25,1,1
+OP-01073,2026-11-18,LinkedIn Ads,Education,11-50,C-Level,Middle East & Africa,9,5,16,1.8,0,0,1,0,1,150.1,0,0
+OP-01074,2026-11-16,Cold Call,Manufacturing,51-200,Director,North America,6,3,8,2.0,0,0,0,0,1,322.91,0,0
+OP-01075,2026-10-17,LinkedIn Ads,Technology,501-1000,Director,Europe,8,6,19,2.6,1,0,1,0,0,170.49,1,1
+OP-01076,2026-10-27,Google Ads,Technology,1000+,Mid,Europe,8,3,13,0.5,0,0,0,0,0,83.68,1,1
+OP-01077,2026-10-30,Referral,Technology,201-500,Mid,Europe,11,3,23,4.9,0,0,1,0,1,64.09,1,0
+OP-01078,2026-11-09,Email Campaign,Technology,1000+,C-Level,Latin America,8,10,11,2.6,1,0,0,0,1,50.12,1,1
+OP-01079,2026-10-22,Cold Call,Healthcare,1000+,Mid,Asia Pacific,3,1,11,0.4,0,0,0,0,1,250.3,0,0
+OP-01080,2026-09-09,Email Campaign,Healthcare,1-10,Mid,North America,9,8,19,4.1,0,0,0,0,1,45.59,0,0
+OP-01081,2026-09-11,Website,Education,1-10,Mid,North America,14,10,27,4.8,0,0,1,0,0,29.97,0,0
+OP-01082,2026-09-03,Website,Retail,51-200,C-Level,North America,8,7,11,0.8,1,0,0,0,1,44.05,1,1
+OP-01083,2026-10-18,Website,Healthcare,1-10,Senior,North America,1,3,7,1.1,0,0,0,0,1,49.8,0,0
+OP-01084,2026-09-22,Webinar,Technology,201-500,Entry,Europe,8,8,11,4.2,0,1,1,0,1,83.45,1,0
+OP-01085,2026-11-16,Trade Show,Technology,11-50,Director,North America,12,6,32,7.4,1,0,0,0,1,419.45,0,0
+OP-01086,2026-11-04,Cold Call,Other,501-1000,Mid,North America,11,5,30,1.9,1,0,1,1,1,216.21,1,0
+OP-01087,2026-10-17,Webinar,Healthcare,1000+,Mid,North America,14,11,23,1.0,0,1,0,1,1,128.69,1,1
+OP-01088,2026-09-04,Email Campaign,Manufacturing,11-50,Mid,Asia Pacific,5,7,13,2.6,0,0,0,0,1,45.82,1,0
+OP-01089,2026-09-07,Referral,Other,51-200,Mid,Asia Pacific,16,10,32,7.8,1,1,0,1,1,59.91,1,0
+OP-01090,2026-10-31,Google Ads,Education,1-10,Senior,Asia Pacific,7,2,6,1.3,0,0,1,1,1,113.8,0,0
+OP-01091,2026-10-30,Webinar,Education,501-1000,Mid,North America,16,5,24,2.2,0,1,0,0,1,89.2,0,0
+OP-01092,2026-11-10,Website,Technology,11-50,Senior,Europe,10,5,15,1.5,1,0,0,0,1,58.57,1,1
+OP-01093,2026-11-14,LinkedIn Ads,Retail,1-10,Senior,North America,5,8,7,0.5,0,0,0,0,1,164.71,1,1
+OP-01094,2026-11-25,Referral,Finance,501-1000,Mid,Europe,9,11,28,0.7,1,1,1,0,1,85.8,1,1
+OP-01095,2026-11-13,Website,Healthcare,1-10,Mid,North America,4,2,12,1.1,0,0,0,0,1,49.75,1,1
+OP-01096,2026-09-28,Referral,Finance,1000+,C-Level,Middle East & Africa,7,7,11,2.1,0,0,1,0,1,50.88,1,1
+OP-01097,2026-11-22,Trade Show,Technology,51-200,Senior,Latin America,5,4,20,6.2,1,0,0,1,1,386.45,1,0
+OP-01098,2026-09-09,Cold Call,Manufacturing,1-10,Director,Europe,17,17,39,11.0,1,0,0,1,1,477.12,1,1
+OP-01099,2026-10-24,Cold Call,Consulting,1-10,Director,Europe,10,9,12,2.8,0,0,1,0,1,182.72,0,0
+OP-01100,2026-10-27,Website,Healthcare,51-200,Mid,Middle East & Africa,9,5,32,1.0,0,0,1,1,1,45.58,0,0
+OP-01101,2026-11-30,Email Campaign,Healthcare,201-500,Director,North America,7,7,17,7.4,1,0,0,0,1,39.17,0,0
+OP-01102,2026-10-08,Website,Education,1000+,C-Level,Europe,9,9,21,2.4,0,1,0,0,1,42.83,0,0
+OP-01103,2026-11-01,Referral,Finance,1-10,Entry,Asia Pacific,5,6,6,1.3,1,1,0,0,0,53.14,0,0
+OP-01104,2026-10-11,Cold Call,Consulting,51-200,Mid,North America,8,8,33,3.7,0,1,0,1,1,396.77,0,0
+OP-01105,2026-10-25,Google Ads,Finance,1000+,Director,North America,10,6,18,0.8,0,0,0,0,1,211.77,0,0
+OP-01106,2026-11-18,Google Ads,Finance,201-500,Entry,Europe,9,9,12,3.2,0,0,0,0,1,151.84,0,0
+OP-01107,2026-11-21,Trade Show,Manufacturing,1-10,Senior,North America,17,10,22,2.0,0,0,0,1,0,245.94,1,0
+OP-01108,2026-10-19,Google Ads,Other,201-500,Senior,Asia Pacific,15,8,23,2.7,0,0,0,0,1,149.9,0,0
+OP-01109,2026-09-07,Website,Manufacturing,51-200,Senior,Latin America,20,19,43,12.0,1,0,1,1,1,44.29,0,0
+OP-01110,2026-10-23,Website,Other,501-1000,Senior,North America,19,12,42,6.3,1,0,1,1,1,63.28,1,1
+OP-01111,2026-10-22,Email Campaign,Manufacturing,51-200,Senior,Asia Pacific,9,9,22,2.8,0,0,0,0,1,36.42,0,0
+OP-01112,2026-11-18,Google Ads,Healthcare,1-10,C-Level,Asia Pacific,8,1,7,3.6,0,0,0,0,1,99.9,0,0
+OP-01113,2026-10-17,LinkedIn Ads,Healthcare,11-50,Mid,Europe,33,15,79,26.0,1,1,1,1,1,138.24,1,0
+OP-01114,2026-11-29,Cold Call,Retail,51-200,Mid,Latin America,2,5,13,1.0,1,0,0,1,1,162.82,0,0
+OP-01115,2026-11-23,Website,Technology,11-50,Senior,North America,3,5,13,5.8,0,0,0,0,1,32.88,0,0
+OP-01116,2026-11-06,Google Ads,Technology,11-50,Mid,Europe,18,8,23,0.9,0,0,1,0,0,251.7,1,1
+OP-01117,2026-09-10,Trade Show,Technology,11-50,Entry,Latin America,14,10,13,1.5,0,1,0,0,1,625.5,1,1
+OP-01118,2026-10-09,Trade Show,Education,51-200,Director,North America,3,1,3,0.4,0,0,0,0,1,546.54,1,1
+OP-01119,2026-10-10,Webinar,Education,51-200,Entry,North America,11,7,23,5.7,0,0,0,0,1,113.76,1,1
+OP-01120,2026-09-03,Webinar,Manufacturing,51-200,Senior,North America,13,5,20,5.2,0,0,0,0,1,60.17,1,1
+OP-01121,2026-11-21,Website,Manufacturing,1-10,Director,North America,22,12,27,2.7,1,1,0,1,1,46.35,1,1
+OP-01122,2026-10-26,Cold Call,Retail,501-1000,Mid,North America,9,10,8,6.5,1,0,0,0,1,316.06,0,0
+OP-01123,2026-09-11,Trade Show,Healthcare,1000+,Senior,Asia Pacific,8,1,14,1.3,0,0,0,0,1,574.18,0,0
+OP-01124,2026-10-09,Website,Finance,11-50,Senior,Europe,20,14,33,7.2,0,1,1,1,0,46.91,1,0
+OP-01125,2026-09-22,Cold Call,Consulting,51-200,C-Level,North America,9,0,14,2.3,0,0,0,0,1,290.48,0,0
+OP-01126,2026-10-18,LinkedIn Ads,Education,51-200,Entry,Asia Pacific,26,16,41,12.4,1,1,1,0,1,122.45,1,1
+OP-01127,2026-09-01,Email Campaign,Education,501-1000,Mid,North America,12,6,24,2.2,0,0,0,1,1,57.06,1,1
+OP-01128,2026-09-07,Google Ads,Technology,1000+,Mid,North America,6,6,4,4.0,0,1,0,0,1,218.29,1,1
+OP-01129,2026-09-06,Website,Other,11-50,Entry,North America,6,5,7,12.2,0,0,0,0,1,22.98,0,0
+OP-01130,2026-09-29,Website,Technology,501-1000,Entry,North America,10,8,27,8.7,0,0,0,1,0,49.07,0,0
+OP-01131,2026-11-03,Email Campaign,Retail,11-50,Director,Europe,12,11,13,0.9,0,0,0,1,1,41.55,1,1
+OP-01132,2026-10-25,Webinar,Other,11-50,C-Level,Middle East & Africa,57,40,114,7.7,1,1,1,1,1,66.17,1,1
+OP-01133,2026-11-20,Referral,Education,11-50,Mid,Europe,4,3,8,0.2,0,0,0,0,1,47.79,0,0
+OP-01134,2026-11-12,LinkedIn Ads,Manufacturing,1-10,Mid,Europe,15,11,36,6.5,1,1,1,1,1,175.34,1,1
+OP-01135,2026-11-28,Referral,Technology,11-50,Senior,North America,6,6,19,3.1,1,0,0,0,1,97.0,0,0
+OP-01136,2026-10-24,LinkedIn Ads,Manufacturing,51-200,Senior,Asia Pacific,15,16,38,10.8,1,0,0,0,1,151.96,0,0
+OP-01137,2026-11-09,Website,Healthcare,1-10,Entry,North America,24,10,38,8.8,1,0,0,1,1,32.51,0,0
+OP-01138,2026-09-21,LinkedIn Ads,Technology,11-50,Entry,Europe,6,3,11,2.6,0,1,0,0,1,217.25,0,0
+OP-01139,2026-10-29,Referral,Healthcare,1-10,Entry,Asia Pacific,7,4,16,1.4,0,1,1,0,1,68.97,1,0
+OP-01140,2026-10-31,Google Ads,Technology,11-50,Mid,Asia Pacific,4,10,19,0.2,0,0,0,0,1,103.3,0,0
+OP-01141,2026-09-11,Website,Technology,1-10,Director,Asia Pacific,2,4,8,2.0,0,0,0,0,1,42.66,0,0
+OP-01142,2026-10-07,Webinar,Healthcare,51-200,C-Level,Europe,16,6,27,3.3,0,0,0,1,1,71.56,0,0
+OP-01143,2026-09-11,Cold Call,Other,1-10,Senior,Asia Pacific,7,13,32,5.6,0,0,0,0,1,188.0,0,0
+OP-01144,2026-10-19,Cold Call,Technology,11-50,Mid,Europe,8,5,15,1.5,0,0,0,0,1,240.39,0,0
+OP-01145,2026-09-30,Cold Call,Finance,51-200,C-Level,North America,13,9,16,4.6,1,0,1,0,1,193.93,1,1
+OP-01146,2026-09-15,Website,Other,11-50,Entry,North America,6,4,8,1.6,0,0,0,0,1,65.03,0,0
+OP-01147,2026-09-04,Website,Finance,201-500,Entry,North America,16,10,21,5.6,0,1,0,1,1,49.26,1,1
+OP-01148,2026-09-25,Trade Show,Retail,501-1000,Director,Europe,15,14,35,2.3,0,1,1,1,1,367.11,1,1
+OP-01149,2026-09-15,Cold Call,Education,51-200,Mid,North America,3,5,10,1.9,0,0,1,0,1,263.83,0,0
+OP-01150,2026-10-11,Google Ads,Technology,1-10,Senior,North America,5,4,10,1.5,0,0,0,0,0,290.58,0,0
+OP-01151,2026-11-22,Google Ads,Finance,11-50,Senior,North America,21,19,51,0.3,1,0,1,1,1,127.73,1,1
+OP-01152,2026-11-13,LinkedIn Ads,Retail,201-500,Senior,Europe,5,5,5,1.9,0,0,0,0,1,154.21,1,0
+OP-01153,2026-09-15,Cold Call,Technology,501-1000,Director,Europe,8,6,23,4.6,0,0,0,0,0,216.16,1,0
+OP-01154,2026-11-01,Cold Call,Healthcare,501-1000,Entry,Latin America,0,2,7,1.1,0,0,0,0,1,149.04,0,0
+OP-01155,2026-10-06,Email Campaign,Other,1-10,Entry,North America,8,7,28,1.2,1,0,0,0,1,56.55,1,1
+OP-01156,2026-09-15,Google Ads,Technology,501-1000,Mid,North America,13,12,19,1.9,1,0,0,1,1,144.63,0,0
+OP-01157,2026-11-20,Email Campaign,Education,201-500,Senior,Asia Pacific,3,4,9,0.6,0,0,0,0,1,72.77,1,0
+OP-01158,2026-10-20,Email Campaign,Finance,1000+,Entry,North America,18,9,27,1.1,0,0,1,1,1,58.35,1,0
+OP-01159,2026-09-27,Trade Show,Technology,501-1000,C-Level,Europe,14,17,20,6.0,0,0,1,0,1,484.36,1,1
+OP-01160,2026-11-20,LinkedIn Ads,Education,11-50,Senior,North America,17,10,37,3.3,1,1,1,1,1,220.14,1,1
+OP-01161,2026-09-28,Webinar,Healthcare,11-50,Mid,North America,14,11,35,3.8,0,1,0,0,1,70.52,1,1
+OP-01162,2026-10-28,Website,Manufacturing,501-1000,Director,North America,19,9,27,12.1,1,1,1,1,1,51.04,1,1
+OP-01163,2026-09-14,Website,Technology,1000+,Senior,Europe,44,30,74,9.3,1,1,1,1,1,32.61,1,1
+OP-01164,2026-11-21,Webinar,Finance,501-1000,Entry,North America,18,19,33,4.9,0,1,1,1,1,83.17,1,1
+OP-01165,2026-11-12,Website,Healthcare,1000+,Senior,North America,7,10,19,1.1,0,0,0,0,1,39.85,0,0
+OP-01166,2026-09-05,Google Ads,Education,51-200,Entry,Latin America,19,12,49,2.5,1,1,1,1,1,196.23,1,1
+OP-01167,2026-10-07,Cold Call,Technology,11-50,Mid,Asia Pacific,20,10,30,7.2,1,1,1,1,1,294.57,1,1
+OP-01168,2026-09-18,Trade Show,Finance,501-1000,Mid,North America,6,2,18,9.5,0,0,0,0,1,426.07,1,0
+OP-01169,2026-10-06,Trade Show,Other,1-10,Mid,Europe,4,4,8,1.5,0,0,0,0,0,253.22,1,0
+OP-01170,2026-10-02,Website,Other,11-50,Director,North America,4,4,2,4.5,0,0,0,0,1,20.36,1,0
+OP-01171,2026-09-19,Webinar,Education,501-1000,Senior,Asia Pacific,10,3,26,2.8,0,0,0,1,1,154.05,1,0
+OP-01172,2026-10-24,Email Campaign,Manufacturing,201-500,Senior,Europe,5,4,10,0.3,0,0,0,0,1,36.32,0,0
+OP-01173,2026-09-25,Website,Healthcare,1000+,C-Level,Europe,13,9,22,7.2,0,0,1,1,0,44.03,1,1
+OP-01174,2026-09-01,Trade Show,Finance,1-10,Senior,North America,12,11,24,3.8,0,0,1,1,1,549.45,1,1
+OP-01175,2026-10-13,Cold Call,Education,1000+,Senior,Latin America,30,21,40,2.7,1,1,1,0,1,119.24,0,0
+OP-01176,2026-10-22,Google Ads,Manufacturing,51-200,Senior,Middle East & Africa,6,1,11,0.9,0,0,0,0,0,142.85,1,0
+OP-01177,2026-10-16,Email Campaign,Finance,1000+,Mid,Europe,9,7,27,7.4,0,0,1,1,1,36.69,1,1
+OP-01178,2026-09-21,Cold Call,Consulting,1-10,Senior,North America,7,5,12,4.7,0,1,0,1,1,282.22,1,0
+OP-01179,2026-11-07,Website,Technology,11-50,Mid,Asia Pacific,7,8,12,2.3,0,0,1,0,1,38.74,1,0
+OP-01180,2026-09-26,Webinar,Education,501-1000,Director,Asia Pacific,1,0,6,1.0,1,0,0,0,0,122.48,0,0
+OP-01181,2026-11-08,Cold Call,Finance,11-50,C-Level,North America,4,3,3,0.9,0,0,0,0,0,164.61,0,0
+OP-01182,2026-09-04,LinkedIn Ads,Retail,1-10,Mid,North America,4,6,19,2.1,1,0,1,0,0,145.05,0,0
+OP-01183,2026-10-04,Cold Call,Healthcare,201-500,Mid,Asia Pacific,5,5,12,8.4,1,0,0,0,1,244.79,0,0
+OP-01184,2026-10-29,Cold Call,Healthcare,501-1000,Entry,North America,10,15,45,4.7,1,0,0,0,0,320.72,0,0
+OP-01185,2026-11-28,Email Campaign,Other,1-10,Director,Europe,12,7,34,8.0,0,1,1,1,1,60.07,1,1
+OP-01186,2026-09-02,Website,Healthcare,11-50,Entry,Latin America,12,2,16,4.3,0,1,0,0,1,37.14,0,0
+OP-01187,2026-10-24,Website,Manufacturing,11-50,Director,Latin America,6,7,12,5.0,0,1,0,0,1,48.52,1,0
+OP-01188,2026-10-08,Referral,Healthcare,201-500,Senior,North America,11,7,18,1.1,0,0,0,0,1,81.15,1,0
+OP-01189,2026-09-18,LinkedIn Ads,Finance,51-200,Senior,Middle East & Africa,6,4,4,2.8,0,0,0,0,1,196.36,0,0
+OP-01190,2026-09-28,Website,Finance,11-50,Mid,North America,6,8,19,0.3,0,0,0,0,1,29.73,0,0
+OP-01191,2026-11-26,Referral,Consulting,51-200,Entry,Middle East & Africa,14,13,29,6.0,0,1,1,0,1,65.16,0,0
+OP-01192,2026-10-17,Website,Retail,51-200,Director,North America,8,6,15,7.1,0,0,0,0,0,56.32,0,0
+OP-01193,2026-09-06,Website,Technology,201-500,Mid,North America,15,9,32,5.3,1,0,0,0,1,30.47,1,0
+OP-01194,2026-10-12,Email Campaign,Education,1-10,Senior,North America,17,14,32,4.2,1,0,1,0,1,33.13,1,1
+OP-01195,2026-11-18,Email Campaign,Technology,1000+,Entry,Latin America,18,11,33,7.9,1,1,1,1,1,61.58,1,1
+OP-01196,2026-09-08,Trade Show,Finance,11-50,Entry,Europe,11,5,12,1.4,0,0,0,0,1,464.17,1,0
+OP-01197,2026-09-21,Trade Show,Retail,501-1000,Entry,North America,8,0,9,0.4,0,0,0,0,1,338.63,0,0
+OP-01198,2026-10-28,LinkedIn Ads,Healthcare,51-200,Entry,Asia Pacific,19,12,32,5.3,1,0,1,1,1,135.08,0,0
+OP-01199,2026-11-09,Website,Technology,1000+,Senior,Asia Pacific,44,18,64,19.3,1,1,1,1,1,43.77,1,1
+OP-01200,2026-11-21,Referral,Manufacturing,201-500,Entry,North America,11,7,16,1.0,1,0,0,0,1,89.47,0,0

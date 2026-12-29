@@ -1,0 +1,91 @@
+{
+  "best_model": "Logistic Regression",
+  "selected_by": "test ROC-AUC",
+  "trained_at": "2026-12-17T16:36:08+00:00",
+  "dataset": {
+    "source": "data/leads.csv -> SQLite data/leads.db",
+    "n_train": 8000,
+    "n_test": 2000,
+    "positive_rate": 0.22
+  },
+  "models": {
+    "Logistic Regression": {
+      "roc_auc": 0.8508,
+      "pr_auc": 0.6163,
+      "brier": 0.1211,
+      "log_loss": 0.3813,
+      "accuracy": 0.831,
+      "precision": 0.6645,
+      "recall": 0.4682,
+      "f1": 0.5493,
+      "cv_auc_mean": 0.8394,
+      "cv_auc_std": 0.0138
+    },
+    "Random Forest": {
+      "roc_auc": 0.8408,
+      "pr_auc": 0.5876,
+      "brier": 0.1234,
+      "log_loss": 0.3891,
+      "accuracy": 0.827,
+      "precision": 0.6655,
+      "recall": 0.4295,
+      "f1": 0.5221,
+      "cv_auc_mean": 0.8333,
+      "cv_auc_std": 0.0115
+    },
+    "LightGBM": {
+      "roc_auc": 0.8435,
+      "pr_auc": 0.59,
+      "brier": 0.1232,
+      "log_loss": 0.3863,
+      "accuracy": 0.822,
+      "precision": 0.6296,
+      "recall": 0.4636,
+      "f1": 0.534,
+      "cv_auc_mean": 0.836,
+      "cv_auc_std": 0.0129
+    }
+  },
+  "business_value": {
+    "baseline_conversion_pct": 22.0,
+    "top_decile_conversion_pct": 70.5,
+    "top20_capture_pct": 54.8,
+    "lift_top20": 2.74
+  },
+  "features": {
+    "categorical": [
+      "lead_source",
+      "industry",
+      "company_size",
+      "job_seniority",
+      "region"
+    ],
+    "numeric": [
+      "monthly_website_visits",
+      "emails_opened",
+      "pages_viewed",
+      "time_on_site_minutes",
+      "downloaded_whitepaper",
+      "attended_webinar",
+      "had_discovery_call",
+      "requested_demo",
+      "email_verified"
+    ],
+    "excluded_for_leakage": [
+      "mql_qualified",
+      "sql_qualified",
+      "sales_cycle_days",
+      "marketing_cost_usd"
+    ]
+  },
+  "thresholds": {
+    "hot": 0.7,
+    "warm": 0.4
+  },
+  "versions": {
+    "python": "3.12.16",
+    "scikit_learn": "1.5.2",
+    "lightgbm": "4.5.0",
+    "pandas": "2.2.3"
+  }
+}
